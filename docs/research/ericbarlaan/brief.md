@@ -4,6 +4,7 @@
 
 - 设计来源：https://ericbarlaan.com/（入口参考：https://ericbarlaan.com/#work）
 - 复刻目标：中文个人求职作品集，内容使用杜逸剑的简历
+- 联系邮箱：chocolajk@gmail.com（站点与改后的简历 PDF 一致）
 - 本地站点：https://chocolajk-glitch.github.io/
 
 ## 路由映射

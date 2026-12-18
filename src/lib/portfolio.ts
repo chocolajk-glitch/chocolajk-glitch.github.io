@@ -7,7 +7,7 @@ export type SiteLink = {
 export const site = {
   name: "杜逸剑",
   role: "AI 应用开发",
-  email: "2431208243@qq.com",
+  email: "chocolajk@gmail.com",
   github: "https://github.com/chocolajk-glitch",
   resume: "/resume.pdf",
   url: "https://chocolajk-glitch.github.io",
