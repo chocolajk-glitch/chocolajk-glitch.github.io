@@ -13,13 +13,13 @@ export const site = {
   url: "https://chocolajk-glitch.github.io",
   title: "杜逸剑 | 软件工程本科生 · AI 应用开发",
   description:
-    "杜逸剑的求职作品集：AI 应用后端、Agent 开发与 RAG 检索。平顶山学院软件工程本科，预计 2027 年 6 月毕业。",
+    "杜逸剑的求职作品集：AI 应用后端、Agent 开发与 RAG 检索。软件工程本科，预计 2027 年 6 月毕业。",
 } as const;
 
 export const intro = {
-  location: "中国 · 平顶山学院 · 2027 年 6 月毕业",
+  location: "中国 · 软件工程本科 · 2027 年 6 月毕业",
   heading: "你好，我是杜逸剑。",
-  lead: "我是平顶山学院软件工程专业的本科生，预计 2027 年 6 月毕业，专注于 AI 应用后端开发、Agent 架构与 RAG 检索。",
+  lead: "我是一名软件工程专业的本科生，预计 2027 年 6 月毕业，专注于 AI 应用后端开发、Agent 架构与 RAG 检索。",
   body: "我曾在重庆富沛和科技与杭州小肤科技担任 AI 全栈开发实习生，参与林业防火共治平台、跨会话记忆插件与皮肤影像科研智能体的开发，也做过商城后端、多模态模型推理网关和线上问题排查。",
   availability:
     "求职方向：AI 应用开发、Agent 开发与后端开发 · 2027 届毕业生。",
@@ -75,7 +75,7 @@ export const homeProjects: HomeProject[] = [
 ];
 
 export const aboutParagraphs = [
-  "我是杜逸剑，平顶山学院软件工程专业的本科生，预计 2027 年 6 月毕业，已通过英语 CET-6。2026 年，我在重庆富沛和科技与杭州小肤科技担任 AI 全栈开发实习生，参与林业智能体、科研 Agent 和业务后端开发。",
+  "我是杜逸剑，一名软件工程专业的本科生，预计 2027 年 6 月毕业，已通过英语 CET-6。2026 年，我在重庆富沛和科技与杭州小肤科技担任 AI 全栈开发实习生，参与林业智能体、科研 Agent 和业务后端开发。",
   "在重庆富沛和科技，我负责林业防火共治平台的 AI 功能开发与迭代，工作覆盖跨会话记忆、RAG 检索评测、运维 Agent、语音配置交互与摄像头巡航规划；在杭州小肤科技，我参与特惠耗材商城后端、多模态推理网关、日志排查自动化与第三方 IP 归属地接口治理。",
   "我的技术栈以 Python 后端、Agent 工作流、RAG 检索与评测为主，也熟悉 Java、FastAPI、Spring Boot、MySQL、Redis、LangGraph 和 DeerFlow。我习惯从真实问题出发，把方案拆成可验证的工程步骤：建立评测基线，定位瓶颈，再回查实际效果。",
 ];
@@ -83,8 +83,8 @@ export const aboutParagraphs = [
 export const timeline = [
   {
     period: "2023.09 — 2027.06",
-    title: "平顶山学院 · 软件工程本科",
-    detail: "软件工程本科在读，预计 2027 年 6 月毕业；英语 CET-6。",
+    title: "软件工程 · 本科",
+    detail: "本科在读，预计 2027 年 6 月毕业；英语 CET-6。",
   },
   {
     period: "2026.04 — 2026.09",

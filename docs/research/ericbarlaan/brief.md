@@ -7,6 +7,8 @@
 - 联系邮箱：chocolajk@gmail.com（站点与改后的简历 PDF 一致）
 - 本地站点：https://chocolajk-glitch.github.io/
 
+后续调整：已按用户要求从网站文案与简历 PDF 中移除院校名称，教育信息保留为「软件工程 · 本科」。
+
 ## 路由映射
 
 | 原站路径 | 本地路径 | 内容 |

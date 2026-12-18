@@ -30,7 +30,7 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer className="wrap footer">
-      <span>© 2026 {site.name} · 中国平顶山</span>
+      <span>© 2026 {site.name} · 中国</span>
       <div>
         <a href={site.github} target="_blank" rel="noopener noreferrer">
           GitHub ↗
