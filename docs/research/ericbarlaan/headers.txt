@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Date: Fri, 18 Dec 2026 02:15:14 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+CF-Cache-Status: HIT
+Cache-Control: public, max-age=0, must-revalidate
+set-cookie: __cf_bm=X8UI6KEhOiBQyMO.vqiHDZNJB.gyB2c1_dP17dCaW5s-1797560114.0322115-1.0.1.1-ShqSYRqTLVB0roV4W3tMCxpkXTwKmmkQ_zDWJH6IZhgsgdlraU7oNJOa_VdD0pMhj8_4yL0eE.K4ETOZs9jB2.iKDVzbSnxuGiQHxg5DA2s.iyvpo.rWDwFYAXzstYPv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ericbarlaan.com; Expires=Fri, 18 Dec 2026 02:45:14 GMT
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: a6baa898b91d1422-SJC
+

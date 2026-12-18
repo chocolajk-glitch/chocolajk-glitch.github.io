@@ -1,0 +1,397 @@
+{
+  "pages": {
+    "home-desktop": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/",
+      "title": "杜逸剑 | 软件工程本科生 · AI 应用开发",
+      "scrollHeight": 2235,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "你好，我是杜逸剑。",
+      "canonical": "https://chocolajk-glitch.github.io/",
+      "styles": {
+        "body": {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", Arial, sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "26.4px",
+          "color": "rgb(32, 32, 32)",
+          "backgroundColor": "rgb(255, 255, 255)"
+        },
+        "h1": {
+          "fontFamily": "Georgia, \"Times New Roman\", \"Songti SC\", \"Noto Serif SC\", \"Source Han Serif SC\", SimSun, serif",
+          "fontSize": "52px",
+          "fontWeight": "400",
+          "letterSpacing": "-1.5px",
+          "lineHeight": "62.4px",
+          "marginBottom": "23px",
+          "color": "rgb(32, 32, 32)"
+        },
+        "h2": {
+          "fontSize": "23px",
+          "fontWeight": "600",
+          "letterSpacing": "-0.5px",
+          "lineHeight": "27.6px"
+        },
+        "introCopy": {
+          "fontSize": "21px",
+          "lineHeight": "32.55px"
+        },
+        "nav": {
+          "minHeight": "92px",
+          "fontSize": "14px",
+          "borderBottomColor": "rgb(222, 222, 222)"
+        },
+        "link": {
+          "color": "rgb(32, 92, 148)",
+          "fontSize": "15px",
+          "textDecorationLine": "underline"
+        },
+        "workRow": {
+          "display": "grid",
+          "gridTemplateColumns": "30px 612px 230px",
+          "gap": "24px",
+          "paddingTop": "32px",
+          "borderBottomColor": "rgb(222, 222, 222)"
+        },
+        "location": {
+          "fontSize": "13px",
+          "color": "rgb(100, 100, 100)"
+        }
+      },
+      "links": [
+        {
+          "text": "跳到正文",
+          "href": "#main",
+          "target": null
+        },
+        {
+          "text": "杜逸剑 / AI 应用开发",
+          "href": "/",
+          "target": null
+        },
+        {
+          "text": "项目",
+          "href": "/#work",
+          "target": null
+        },
+        {
+          "text": "背景",
+          "href": "/#about",
+          "target": null
+        },
+        {
+          "text": "邮箱",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "简历（PDF）",
+          "href": "/resume.pdf",
+          "target": null
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/chocolajk-glitch",
+          "target": "_blank"
+        },
+        {
+          "text": "发邮件",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "皮肤影像科研智能体",
+          "href": "/projects/deerflow-agent/",
+          "target": null
+        },
+        {
+          "text": "项目笔记",
+          "href": "/projects/deerflow-agent/",
+          "target": null
+        },
+        {
+          "text": "可插拔通用记忆插件",
+          "href": "/projects/memory-plugin/",
+          "target": null
+        },
+        {
+          "text": "项目笔记",
+          "href": "/projects/memory-plugin/",
+          "target": null
+        },
+        {
+          "text": "林业智能体 RAG 与运维助手",
+          "href": "/projects/forestry-rag/",
+          "target": null
+        },
+        {
+          "text": "项目笔记",
+          "href": "/projects/forestry-rag/",
+          "target": null
+        },
+        {
+          "text": "2431208243@qq.com",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "GitHub ↗",
+          "href": "https://github.com/chocolajk-glitch",
+          "target": "_blank"
+        },
+        {
+          "text": "邮箱 ↗",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "隐私",
+          "href": "/privacy/",
+          "target": null
+        }
+      ]
+    },
+    "deerflow-desktop": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/projects/deerflow-agent/",
+      "title": "皮肤影像科研智能体 | 杜逸剑",
+      "scrollHeight": 2065,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "皮肤影像科研智能体",
+      "canonical": "https://chocolajk-glitch.github.io/projects/deerflow-agent/"
+    },
+    "memory-desktop": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/projects/memory-plugin/",
+      "title": "可插拔通用记忆插件 | 杜逸剑",
+      "scrollHeight": 1515,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "可插拔通用记忆插件",
+      "canonical": "https://chocolajk-glitch.github.io/projects/memory-plugin/"
+    },
+    "forestry-desktop": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/projects/forestry-rag/",
+      "title": "林业智能体 RAG 与运维助手 | 杜逸剑",
+      "scrollHeight": 2408,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "林业智能体 RAG 与运维助手",
+      "canonical": "https://chocolajk-glitch.github.io/projects/forestry-rag/"
+    },
+    "privacy-desktop": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/privacy/",
+      "title": "隐私 | 杜逸剑",
+      "scrollHeight": 1000,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "隐私",
+      "canonical": "https://chocolajk-glitch.github.io/privacy/"
+    },
+    "notfound-desktop": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/404.html",
+      "title": "页面未找到 | 杜逸剑",
+      "scrollHeight": 1000,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "页面未找到",
+      "canonical": "https://chocolajk-glitch.github.io/"
+    },
+    "home-mobile": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/",
+      "title": "杜逸剑 | 软件工程本科生 · AI 应用开发",
+      "scrollHeight": 2992,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "你好，我是杜逸剑。",
+      "canonical": "https://chocolajk-glitch.github.io/",
+      "styles": {
+        "body": {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", Arial, sans-serif",
+          "fontSize": "15px",
+          "lineHeight": "24.75px",
+          "color": "rgb(32, 32, 32)",
+          "backgroundColor": "rgb(255, 255, 255)"
+        },
+        "h1": {
+          "fontFamily": "Georgia, \"Times New Roman\", \"Songti SC\", \"Noto Serif SC\", \"Source Han Serif SC\", SimSun, serif",
+          "fontSize": "39.39px",
+          "fontWeight": "400",
+          "letterSpacing": "-1.5px",
+          "lineHeight": "47.268px",
+          "marginBottom": "23px",
+          "color": "rgb(32, 32, 32)"
+        },
+        "h2": {
+          "fontSize": "23px",
+          "fontWeight": "600",
+          "letterSpacing": "-0.5px",
+          "lineHeight": "27.6px"
+        },
+        "introCopy": {
+          "fontSize": "19px",
+          "lineHeight": "29.45px"
+        },
+        "nav": {
+          "minHeight": "75px",
+          "fontSize": "13px",
+          "borderBottomColor": "rgb(222, 222, 222)"
+        },
+        "link": {
+          "color": "rgb(32, 92, 148)",
+          "fontSize": "15px",
+          "textDecorationLine": "underline"
+        },
+        "workRow": {
+          "display": "grid",
+          "gridTemplateColumns": "20px 321px",
+          "gap": "13px",
+          "paddingTop": "27px",
+          "borderBottomColor": "rgb(222, 222, 222)"
+        },
+        "location": {
+          "fontSize": "13px",
+          "color": "rgb(100, 100, 100)"
+        }
+      },
+      "links": [
+        {
+          "text": "跳到正文",
+          "href": "#main",
+          "target": null
+        },
+        {
+          "text": "杜逸剑 / AI 应用开发",
+          "href": "/",
+          "target": null
+        },
+        {
+          "text": "项目",
+          "href": "/#work",
+          "target": null
+        },
+        {
+          "text": "背景",
+          "href": "/#about",
+          "target": null
+        },
+        {
+          "text": "邮箱",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "简历（PDF）",
+          "href": "/resume.pdf",
+          "target": null
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/chocolajk-glitch",
+          "target": "_blank"
+        },
+        {
+          "text": "发邮件",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "皮肤影像科研智能体",
+          "href": "/projects/deerflow-agent/",
+          "target": null
+        },
+        {
+          "text": "项目笔记",
+          "href": "/projects/deerflow-agent/",
+          "target": null
+        },
+        {
+          "text": "可插拔通用记忆插件",
+          "href": "/projects/memory-plugin/",
+          "target": null
+        },
+        {
+          "text": "项目笔记",
+          "href": "/projects/memory-plugin/",
+          "target": null
+        },
+        {
+          "text": "林业智能体 RAG 与运维助手",
+          "href": "/projects/forestry-rag/",
+          "target": null
+        },
+        {
+          "text": "项目笔记",
+          "href": "/projects/forestry-rag/",
+          "target": null
+        },
+        {
+          "text": "2431208243@qq.com",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "GitHub ↗",
+          "href": "https://github.com/chocolajk-glitch",
+          "target": "_blank"
+        },
+        {
+          "text": "邮箱 ↗",
+          "href": "mailto:2431208243@qq.com",
+          "target": null
+        },
+        {
+          "text": "隐私",
+          "href": "/privacy/",
+          "target": null
+        }
+      ]
+    },
+    "deerflow-mobile": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/projects/deerflow-agent/",
+      "title": "皮肤影像科研智能体 | 杜逸剑",
+      "scrollHeight": 3100,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "皮肤影像科研智能体",
+      "canonical": "https://chocolajk-glitch.github.io/projects/deerflow-agent/"
+    },
+    "memory-mobile": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/projects/memory-plugin/",
+      "title": "可插拔通用记忆插件 | 杜逸剑",
+      "scrollHeight": 2243,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "可插拔通用记忆插件",
+      "canonical": "https://chocolajk-glitch.github.io/projects/memory-plugin/"
+    },
+    "forestry-mobile": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/projects/forestry-rag/",
+      "title": "林业智能体 RAG 与运维助手 | 杜逸剑",
+      "scrollHeight": 3502,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "林业智能体 RAG 与运维助手",
+      "canonical": "https://chocolajk-glitch.github.io/projects/forestry-rag/"
+    },
+    "notfound-mobile": {
+      "status": 200,
+      "url": "http://127.0.0.1:4173/404.html",
+      "title": "页面未找到 | 杜逸剑",
+      "scrollHeight": 844,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "页面未找到",
+      "canonical": "https://chocolajk-glitch.github.io/"
+    }
+  },
+  "console": []
+}
