@@ -21,6 +21,11 @@
       "detail": ""
     },
     {
+      "name": "no school name /",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "home shows new email",
       "ok": true,
       "detail": ""
@@ -56,6 +61,11 @@
       "detail": ""
     },
     {
+      "name": "no school name /projects/deerflow-agent/",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "status /projects/memory-plugin/",
       "ok": true,
       "detail": "200"
@@ -72,6 +82,11 @@
     },
     {
       "name": "canonical /projects/memory-plugin/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no school name /projects/memory-plugin/",
       "ok": true,
       "detail": ""
     },
@@ -96,6 +111,11 @@
       "detail": ""
     },
     {
+      "name": "no school name /projects/forestry-rag/",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "status /privacy/",
       "ok": true,
       "detail": "200"
@@ -116,6 +136,11 @@
       "detail": ""
     },
     {
+      "name": "no school name /privacy/",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "status /404.html",
       "ok": true,
       "detail": "200"
@@ -132,6 +157,11 @@
     },
     {
       "name": "canonical /404.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no school name /404.html",
       "ok": true,
       "detail": ""
     },
