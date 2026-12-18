@@ -21,6 +21,21 @@
       "detail": ""
     },
     {
+      "name": "home shows new email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home has new mailto link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home no old email",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "status /projects/deerflow-agent/",
       "ok": true,
       "detail": "200"
