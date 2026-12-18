@@ -59,6 +59,7 @@
 - 原站 `/favicon.svg` → 自绘 `DY` 图标（不复制原作者 EB 图标）
 - 原站 `/site.js` → 改写为 React 客户端组件 `RetrievalExplorer.tsx`
 - 原站 `/eric-barlaan-resume.pdf` → 替换为 `public/resume.pdf`（杜逸剑简历）
+- 首页头像 → 用户提供的 1058×1058 图片，保存为 `public/avatar.jpg`；桌面右置 200px，≤760px 为 144px，≤680px 堆叠到介绍上方 112px，≤520px 为 100px，1px 边框 + 圆角
 
 ## 已观察状态
 

@@ -25,9 +25,12 @@ small{font-size:13px}
 .nav-links a{color:var(--ink);text-decoration:none}
 .nav-links a:hover{text-decoration:underline}
 .intro{padding-top:64px;padding-bottom:49px}
+.intro-layout{display:grid;grid-template-columns:minmax(0,1fr) 200px;column-gap:40px;align-items:start}
+.intro-avatar{width:200px;margin:30px 0 0;justify-self:end}
+.intro-avatar img{display:block;width:100%;height:auto;aspect-ratio:1/1;border:1px solid var(--line);border-radius:24px;object-fit:cover}
 .location{color:var(--muted);font-size:13px;margin-bottom:14px}
 .intro h1{margin-bottom:23px}
-.intro>p:not(.location):not(.availability){max-width:640px}
+.intro-content>p:not(.location):not(.availability){max-width:640px}
 .intro-copy{font-size:21px;line-height:1.55}
 .intro-links{display:flex;gap:24px;margin:24px 0 15px;font-size:15px}
 .availability{font-size:13px;color:var(--muted);margin-bottom:0}
@@ -120,6 +123,9 @@ figcaption{font-size:11px;color:var(--muted);line-height:1.5;margin-top:10px}
 .nav{min-height:75px}
 .nav-links{gap:18px}
 .intro{padding-top:45px;padding-bottom:40px}
+.intro-layout{grid-template-columns:minmax(0,1fr) 144px;column-gap:28px}
+.intro-avatar{width:144px;margin-top:24px}
+.intro-avatar img{border-radius:18px}
 .project-row{grid-template-columns:23px minmax(0,1fr) 160px;gap:16px}
 .project-note{padding-left:15px}
 .case-layout{grid-template-columns:minmax(0,1fr);gap:20px}
@@ -129,12 +135,19 @@ figcaption{font-size:11px;color:var(--muted);line-height:1.5;margin-top:10px}
 .case-facts{gap:15px}
 }
 
+@media(max-width:680px){
+.intro-layout{display:flex;flex-direction:column}
+.intro-avatar{order:-1;width:112px;margin:0 0 22px;align-self:flex-start}
+}
+
 @media(max-width:520px){body{font-size:15px}
 .wrap{width:calc(100% - 36px)}
 .nav{font-size:13px;gap:15px}
 .nav-links{gap:14px}
 .intro h1{font-size:clamp(30px,10.1vw,43px)}
 .intro-copy{font-size:19px}
+.intro-avatar{width:100px;margin-bottom:18px}
+.intro-avatar img{border-radius:16px}
 .section-heading>span{display:none}
 .project-row{grid-template-columns:20px minmax(0,1fr);gap:13px;padding:27px 0}
 .project-side{grid-column:2}

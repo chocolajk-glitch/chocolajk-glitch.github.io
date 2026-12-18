@@ -41,6 +41,26 @@
       "detail": ""
     },
     {
+      "name": "avatar present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "avatar loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "avatar right of intro on desktop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "avatar desktop size",
+      "ok": true,
+      "detail": "{\"x\":980,\"y\":186,\"width\":200,\"height\":200}"
+    },
+    {
       "name": "status /projects/deerflow-agent/",
       "ok": true,
       "detail": "200"
@@ -397,6 +417,11 @@
     },
     {
       "name": "home anchor #contact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "avatar stacks above intro on mobile",
       "ok": true,
       "detail": ""
     },

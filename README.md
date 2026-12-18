@@ -41,6 +41,7 @@ npm run check    # lint + typecheck + 静态导出构建
 
 - [`src/components/sites/ericbarlaan/`](src/components/sites/ericbarlaan/)：首页、项目笔记、页头和页脚组件
 - [`src/app/globals.css`](src/app/globals.css)：全站样式与响应式规则
+- [`public/avatar.jpg`](public/avatar.jpg)：首页自我介绍右侧的头像（桌面 200px，移动端顶部 100px）
 - [`public/resume.pdf`](public/resume.pdf)：简历文件（替换文件名保持 `resume.pdf` 即可）
 - [`public/favicon.svg`](public/favicon.svg) / [`public/favicon.ico`](public/favicon.ico)：站点图标
 

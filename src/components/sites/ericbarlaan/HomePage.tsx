@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   aboutNote,
@@ -16,18 +17,32 @@ export function HomePage() {
       <SiteHeader />
       <main id="main">
         <section className="wrap intro">
-          <p className="location">{intro.location}</p>
-          <h1>{intro.heading}</h1>
-          <p className="intro-copy">{intro.lead}</p>
-          <p>{intro.body}</p>
-          <div className="intro-links">
-            <a href={site.resume}>简历（PDF）</a>
-            <a href={site.github} target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-            <a href={`mailto:${site.email}`}>发邮件</a>
+          <div className="intro-layout">
+            <div className="intro-content">
+              <p className="location">{intro.location}</p>
+              <h1>{intro.heading}</h1>
+              <p className="intro-copy">{intro.lead}</p>
+              <p>{intro.body}</p>
+              <div className="intro-links">
+                <a href={site.resume}>简历（PDF）</a>
+                <a href={site.github} target="_blank" rel="noopener noreferrer">
+                  GitHub
+                </a>
+                <a href={`mailto:${site.email}`}>发邮件</a>
+              </div>
+              <p className="availability">{intro.availability}</p>
+            </div>
+            <figure className="intro-avatar">
+              <Image
+                src="/avatar.jpg"
+                alt="杜逸剑的卡通头像"
+                width={1058}
+                height={1058}
+                sizes="(max-width: 520px) 100px, (max-width: 680px) 112px, (max-width: 760px) 144px, 200px"
+                loading="eager"
+              />
+            </figure>
           </div>
-          <p className="availability">{intro.availability}</p>
         </section>
 
         <section id="work" className="wrap work">
