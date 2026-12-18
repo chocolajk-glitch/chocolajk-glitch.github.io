@@ -63,4 +63,4 @@
 - 原站首页高度 2397px（桌面）/ 3219px（移动）；本地首页高度 2235px（桌面）/ 3048px（移动），差异来自中文文案长度与中文字体行高
 - 本地 `npm run check` 通过：ESLint、TypeScript、Next.js 静态导出
 - 本地 Playwright 检查：所有页面 200，无 console error/warning，无横向溢出，内部链接可访问
-- 线上检查：待部署后补充
+- 线上检查（2026-12-18）：88 项通过、0 error、0 warning；覆盖线上标题与 canonical、全部内部链接、`resume.pdf`、锚点滚动、项目切换、检索链路交互与 404 页面。结果见 `qa-live-report.json`，对应 Actions 部署运行 `50210694349`。

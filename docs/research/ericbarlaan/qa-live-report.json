@@ -1,0 +1,447 @@
+{
+  "checks": [
+    {
+      "name": "status /",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "title /",
+      "ok": true,
+      "detail": "杜逸剑 | 软件工程本科生 · AI 应用开发"
+    },
+    {
+      "name": "h1 /",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "title /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "皮肤影像科研智能体 | 杜逸剑"
+    },
+    {
+      "name": "h1 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /projects/deerflow-agent/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status /projects/memory-plugin/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "title /projects/memory-plugin/",
+      "ok": true,
+      "detail": "可插拔通用记忆插件 | 杜逸剑"
+    },
+    {
+      "name": "h1 /projects/memory-plugin/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /projects/memory-plugin/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status /projects/forestry-rag/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "title /projects/forestry-rag/",
+      "ok": true,
+      "detail": "林业智能体 RAG 与运维助手 | 杜逸剑"
+    },
+    {
+      "name": "h1 /projects/forestry-rag/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /projects/forestry-rag/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status /privacy/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "title /privacy/",
+      "ok": true,
+      "detail": "隐私 | 杜逸剑"
+    },
+    {
+      "name": "h1 /privacy/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /privacy/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status /404.html",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "title /404.html",
+      "ok": true,
+      "detail": "页面未找到 | 杜逸剑"
+    },
+    {
+      "name": "h1 /404.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical /404.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow 1440 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "no horizontal overflow 1440 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "no horizontal overflow 1440 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "no horizontal overflow 1440 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "no horizontal overflow 1440 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "no horizontal overflow 1024 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1024,\"innerWidth\":1024}"
+    },
+    {
+      "name": "no horizontal overflow 1024 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1024,\"innerWidth\":1024}"
+    },
+    {
+      "name": "no horizontal overflow 1024 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1024,\"innerWidth\":1024}"
+    },
+    {
+      "name": "no horizontal overflow 1024 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1024,\"innerWidth\":1024}"
+    },
+    {
+      "name": "no horizontal overflow 1024 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1024,\"innerWidth\":1024}"
+    },
+    {
+      "name": "no horizontal overflow 768 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
+    },
+    {
+      "name": "no horizontal overflow 768 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
+    },
+    {
+      "name": "no horizontal overflow 768 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
+    },
+    {
+      "name": "no horizontal overflow 768 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
+    },
+    {
+      "name": "no horizontal overflow 768 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
+    },
+    {
+      "name": "no horizontal overflow 521 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 520 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 390 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "no horizontal overflow 390 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "no horizontal overflow 390 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "no horizontal overflow 390 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "no horizontal overflow 390 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390}"
+    },
+    {
+      "name": "no horizontal overflow 320 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":320,\"innerWidth\":320}"
+    },
+    {
+      "name": "no horizontal overflow 320 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":320,\"innerWidth\":320}"
+    },
+    {
+      "name": "no horizontal overflow 320 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":320,\"innerWidth\":320}"
+    },
+    {
+      "name": "no horizontal overflow 320 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":320,\"innerWidth\":320}"
+    },
+    {
+      "name": "no horizontal overflow 320 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":320,\"innerWidth\":320}"
+    },
+    {
+      "name": "internal link /",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /#about",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /#work",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /privacy/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/forestry-rag/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /projects/memory-plugin/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "internal link /resume.pdf",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "home anchor #main",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home anchor #work",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home anchor #about",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home anchor #contact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "resume.pdf status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "resume.pdf content type",
+      "ok": true,
+      "detail": "application/pdf"
+    },
+    {
+      "name": "resume.pdf size",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav 项目 scrolls to #work",
+      "ok": true,
+      "detail": "top=24"
+    },
+    {
+      "name": "project click navigates to first case study",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "case study canonical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back to all projects scrolls to #work",
+      "ok": true,
+      "detail": "top=24"
+    },
+    {
+      "name": "explorer first state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "explorer first press",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "explorer updates panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "explorer pressed state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "explorer previous press cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next case link works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "404 page status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "404 page message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "favicon svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "favicon ico",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "metrics": {}
+}
