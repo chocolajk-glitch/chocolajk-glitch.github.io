@@ -64,9 +64,10 @@
 
 - 截图：`docs/design-references/v2-local-*`（桌面 1440×1000、移动 390×844，含各个首页区块与项目页）
 - 观察数据：`docs/research/ericbarlaan/v2-observation.json`
-- QA：`docs/research/ericbarlaan/qa-report.json`
+- QA：`docs/research/ericbarlaan/qa-report.json`（本地）、`docs/research/ericbarlaan/qa-live-report.json`（线上）
 - `npm run check` 通过
 - 自动检查覆盖 13 个宽度、5 个页面、标题 / canonical / 导航 / 图片加载 / 内部链接 / 锚点滚动 / 项目切换 / 检索交互 / 404
+- 线上验证：Actions 部署成功，174 项线上检查全部通过（0 error / 0 warning）
 
 ## 明确未做
 
