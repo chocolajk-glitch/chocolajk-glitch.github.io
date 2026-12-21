@@ -72,6 +72,7 @@
 - 校验六个导航锚点、项目跳转与返回、下一个项目、检索交互、Notes 分类 / 搜索 / 空状态 / 清除筛选。
 - 自动检查“无渐变、无阴影、无圆角卡片”、无封面图片、900px 版心与主题色变量。
 - 截图：`docs/design-references/v3-local-*`；观察数据：`docs/research/ericbarlaan/v3-observation.json`。
+- 线上验证：GitHub Actions 部署成功；线上复跑 296 项全部通过（0 error / 0 warning），报告为 `qa-live-report.json`。
 
 ## 仍待确认
 

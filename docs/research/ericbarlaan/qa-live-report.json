@@ -1,4 +1,5 @@
 {
+  "version": "v3",
   "checks": [
     {
       "name": "status /",
@@ -12,6 +13,11 @@
     },
     {
       "name": "h1 /",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 /",
       "ok": true,
       "detail": ""
     },
@@ -41,12 +47,32 @@
       "detail": ""
     },
     {
+      "name": "nav has six required links",
+      "ok": true,
+      "detail": "[{\"text\":\"Home\",\"href\":\"/#home\"},{\"text\":\"Projects\",\"href\":\"/#projects\"},{\"text\":\"Notes\",\"href\":\"/#notes\"},{\"text\":\"Journey\",\"href\":\"/#journey\"},{\"text\":\"About\",\"href\":\"/#about\"},{\"text\":\"Contact\",\"href\":\"/#contact\"}]"
+    },
+    {
+      "name": "nav links point to home anchors",
+      "ok": true,
+      "detail": "[{\"text\":\"Home\",\"href\":\"/#home\"},{\"text\":\"Projects\",\"href\":\"/#projects\"},{\"text\":\"Notes\",\"href\":\"/#notes\"},{\"text\":\"Journey\",\"href\":\"/#journey\"},{\"text\":\"About\",\"href\":\"/#about\"},{\"text\":\"Contact\",\"href\":\"/#contact\"}]"
+    },
+    {
       "name": "home shows new email",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "home has new mailto link",
+      "name": "home has email link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home has github link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home has resume link",
       "ok": true,
       "detail": ""
     },
@@ -56,14 +82,39 @@
       "detail": ""
     },
     {
-      "name": "nav has six required links",
+      "name": "v3 palette tokens are present",
       "ok": true,
-      "detail": "[{\"text\":\"Home\",\"href\":\"/#home\"},{\"text\":\"Projects\",\"href\":\"/#projects\"},{\"text\":\"Notes\",\"href\":\"/#notes\"},{\"text\":\"Journey\",\"href\":\"/#journey\"},{\"text\":\"About\",\"href\":\"/#about\"},{\"text\":\"Contact\",\"href\":\"/#contact\"}]"
+      "detail": "#f7f6f2|#252522|#88847d|#b45f48|#e7e3da|#f1efe9"
     },
     {
-      "name": "nav links point to home anchors",
+      "name": "body is warm paper",
       "ok": true,
-      "detail": "[{\"text\":\"Home\",\"href\":\"/#home\"},{\"text\":\"Projects\",\"href\":\"/#projects\"},{\"text\":\"Notes\",\"href\":\"/#notes\"},{\"text\":\"Journey\",\"href\":\"/#journey\"},{\"text\":\"About\",\"href\":\"/#about\"},{\"text\":\"Contact\",\"href\":\"/#contact\"}]"
+      "detail": "rgb(247, 246, 242)"
+    },
+    {
+      "name": "no gradient treatments",
+      "ok": true,
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+    },
+    {
+      "name": "no shadows",
+      "ok": true,
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+    },
+    {
+      "name": "no rounded cards or pills",
+      "ok": true,
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+    },
+    {
+      "name": "editorial wrap is 900px wide",
+      "ok": true,
+      "detail": "900"
+    },
+    {
+      "name": "five numbered content sections",
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "avatar present",
@@ -76,42 +127,62 @@
       "detail": ""
     },
     {
+      "name": "portrait is small and integrated",
+      "ok": true,
+      "detail": "{\"x\":1024,\"y\":398.0625,\"width\":146,\"height\":146}"
+    },
+    {
       "name": "portrait right of hero copy on desktop",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "portrait desktop size",
-      "ok": true,
-      "detail": "{\"x\":996.460693359375,\"y\":151.46070861816406,\"width\":281.07861328125,\"height\":281.07859802246094}"
-    },
-    {
-      "name": "now card present",
+      "name": "only the avatar image on home",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "three project cards",
+      "name": "name is the dominant type size",
+      "ok": true,
+      "detail": "142"
+    },
+    {
+      "name": "home uses three project rows",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "three project covers",
+      "name": "no old project cards remain",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "one featured project",
+      "name": "no cover images on home",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "three note topics",
+      "name": "project rows are separated by rules",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "three project notes listed",
+      "name": "notes initially list three project notes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notes show four categories plus All",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reading category is present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search field present",
       "ok": true,
       "detail": ""
     },
@@ -126,37 +197,27 @@
       "detail": ""
     },
     {
-      "name": "contact has email row",
+      "name": "three about facts",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "notes honest empty state",
+      "name": "four about paragraphs",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "home uses latest project title",
+      "name": "contact has plain mail link",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "home has no old project title",
+      "name": "contact has two plain links",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "home has no removed model-training item",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "journey shows updated internship end month",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "journey mentions 颜佳ai生美/科研版",
+      "name": "page transition is a single short fade",
       "ok": true,
       "detail": ""
     },
@@ -172,6 +233,11 @@
     },
     {
       "name": "h1 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 /projects/deerflow-agent/",
       "ok": true,
       "detail": ""
     },
@@ -216,6 +282,11 @@
       "detail": ""
     },
     {
+      "name": "one h1 /projects/memory-plugin/",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "canonical /projects/memory-plugin/",
       "ok": true,
       "detail": ""
@@ -252,6 +323,11 @@
     },
     {
       "name": "h1 /projects/forestry-rag/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 /projects/forestry-rag/",
       "ok": true,
       "detail": ""
     },
@@ -296,6 +372,11 @@
       "detail": ""
     },
     {
+      "name": "one h1 /privacy/",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "canonical /privacy/",
       "ok": true,
       "detail": ""
@@ -332,6 +413,11 @@
     },
     {
       "name": "h1 /404.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 /404.html",
       "ok": true,
       "detail": ""
     },
@@ -486,6 +572,56 @@
       "detail": "{\"scrollWidth\":900,\"innerWidth\":900}"
     },
     {
+      "name": "no horizontal overflow 861 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":861,\"innerWidth\":861}"
+    },
+    {
+      "name": "no horizontal overflow 861 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":861,\"innerWidth\":861}"
+    },
+    {
+      "name": "no horizontal overflow 861 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":861,\"innerWidth\":861}"
+    },
+    {
+      "name": "no horizontal overflow 861 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":861,\"innerWidth\":861}"
+    },
+    {
+      "name": "no horizontal overflow 861 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":861,\"innerWidth\":861}"
+    },
+    {
+      "name": "no horizontal overflow 860 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":860,\"innerWidth\":860}"
+    },
+    {
+      "name": "no horizontal overflow 860 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":860,\"innerWidth\":860}"
+    },
+    {
+      "name": "no horizontal overflow 860 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":860,\"innerWidth\":860}"
+    },
+    {
+      "name": "no horizontal overflow 860 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":860,\"innerWidth\":860}"
+    },
+    {
+      "name": "no horizontal overflow 860 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":860,\"innerWidth\":860}"
+    },
+    {
       "name": "no horizontal overflow 821 /",
       "ok": true,
       "detail": "{\"scrollWidth\":821,\"innerWidth\":821}"
@@ -536,6 +672,56 @@
       "detail": "{\"scrollWidth\":820,\"innerWidth\":820}"
     },
     {
+      "name": "no horizontal overflow 801 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":801,\"innerWidth\":801}"
+    },
+    {
+      "name": "no horizontal overflow 801 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":801,\"innerWidth\":801}"
+    },
+    {
+      "name": "no horizontal overflow 801 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":801,\"innerWidth\":801}"
+    },
+    {
+      "name": "no horizontal overflow 801 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":801,\"innerWidth\":801}"
+    },
+    {
+      "name": "no horizontal overflow 801 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":801,\"innerWidth\":801}"
+    },
+    {
+      "name": "no horizontal overflow 800 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":800,\"innerWidth\":800}"
+    },
+    {
+      "name": "no horizontal overflow 800 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":800,\"innerWidth\":800}"
+    },
+    {
+      "name": "no horizontal overflow 800 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":800,\"innerWidth\":800}"
+    },
+    {
+      "name": "no horizontal overflow 800 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":800,\"innerWidth\":800}"
+    },
+    {
+      "name": "no horizontal overflow 800 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":800,\"innerWidth\":800}"
+    },
+    {
       "name": "no horizontal overflow 768 /",
       "ok": true,
       "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
@@ -559,6 +745,81 @@
       "name": "no horizontal overflow 768 /privacy/",
       "ok": true,
       "detail": "{\"scrollWidth\":768,\"innerWidth\":768}"
+    },
+    {
+      "name": "no horizontal overflow 721 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":721,\"innerWidth\":721}"
+    },
+    {
+      "name": "no horizontal overflow 721 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":721,\"innerWidth\":721}"
+    },
+    {
+      "name": "no horizontal overflow 721 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":721,\"innerWidth\":721}"
+    },
+    {
+      "name": "no horizontal overflow 721 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":721,\"innerWidth\":721}"
+    },
+    {
+      "name": "no horizontal overflow 721 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":721,\"innerWidth\":721}"
+    },
+    {
+      "name": "no horizontal overflow 720 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":720,\"innerWidth\":720}"
+    },
+    {
+      "name": "no horizontal overflow 720 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":720,\"innerWidth\":720}"
+    },
+    {
+      "name": "no horizontal overflow 720 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":720,\"innerWidth\":720}"
+    },
+    {
+      "name": "no horizontal overflow 720 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":720,\"innerWidth\":720}"
+    },
+    {
+      "name": "no horizontal overflow 720 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":720,\"innerWidth\":720}"
+    },
+    {
+      "name": "no horizontal overflow 701 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":701,\"innerWidth\":701}"
+    },
+    {
+      "name": "no horizontal overflow 701 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":701,\"innerWidth\":701}"
+    },
+    {
+      "name": "no horizontal overflow 701 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":701,\"innerWidth\":701}"
+    },
+    {
+      "name": "no horizontal overflow 701 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":701,\"innerWidth\":701}"
+    },
+    {
+      "name": "no horizontal overflow 701 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":701,\"innerWidth\":701}"
     },
     {
       "name": "no horizontal overflow 700 /",
@@ -586,6 +847,81 @@
       "detail": "{\"scrollWidth\":700,\"innerWidth\":700}"
     },
     {
+      "name": "no horizontal overflow 641 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":641,\"innerWidth\":641}"
+    },
+    {
+      "name": "no horizontal overflow 641 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":641,\"innerWidth\":641}"
+    },
+    {
+      "name": "no horizontal overflow 641 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":641,\"innerWidth\":641}"
+    },
+    {
+      "name": "no horizontal overflow 641 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":641,\"innerWidth\":641}"
+    },
+    {
+      "name": "no horizontal overflow 641 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":641,\"innerWidth\":641}"
+    },
+    {
+      "name": "no horizontal overflow 640 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":640,\"innerWidth\":640}"
+    },
+    {
+      "name": "no horizontal overflow 640 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":640,\"innerWidth\":640}"
+    },
+    {
+      "name": "no horizontal overflow 640 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":640,\"innerWidth\":640}"
+    },
+    {
+      "name": "no horizontal overflow 640 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":640,\"innerWidth\":640}"
+    },
+    {
+      "name": "no horizontal overflow 640 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":640,\"innerWidth\":640}"
+    },
+    {
+      "name": "no horizontal overflow 621 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":621,\"innerWidth\":621}"
+    },
+    {
+      "name": "no horizontal overflow 621 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":621,\"innerWidth\":621}"
+    },
+    {
+      "name": "no horizontal overflow 621 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":621,\"innerWidth\":621}"
+    },
+    {
+      "name": "no horizontal overflow 621 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":621,\"innerWidth\":621}"
+    },
+    {
+      "name": "no horizontal overflow 621 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":621,\"innerWidth\":621}"
+    },
+    {
       "name": "no horizontal overflow 620 /",
       "ok": true,
       "detail": "{\"scrollWidth\":620,\"innerWidth\":620}"
@@ -611,6 +947,31 @@
       "detail": "{\"scrollWidth\":620,\"innerWidth\":620}"
     },
     {
+      "name": "no horizontal overflow 561 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":561,\"innerWidth\":561}"
+    },
+    {
+      "name": "no horizontal overflow 561 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":561,\"innerWidth\":561}"
+    },
+    {
+      "name": "no horizontal overflow 561 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":561,\"innerWidth\":561}"
+    },
+    {
+      "name": "no horizontal overflow 561 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":561,\"innerWidth\":561}"
+    },
+    {
+      "name": "no horizontal overflow 561 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":561,\"innerWidth\":561}"
+    },
+    {
       "name": "no horizontal overflow 560 /",
       "ok": true,
       "detail": "{\"scrollWidth\":560,\"innerWidth\":560}"
@@ -634,6 +995,106 @@
       "name": "no horizontal overflow 560 /privacy/",
       "ok": true,
       "detail": "{\"scrollWidth\":560,\"innerWidth\":560}"
+    },
+    {
+      "name": "no horizontal overflow 521 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 521 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":521,\"innerWidth\":521}"
+    },
+    {
+      "name": "no horizontal overflow 520 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 520 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":520,\"innerWidth\":520}"
+    },
+    {
+      "name": "no horizontal overflow 421 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":421,\"innerWidth\":421}"
+    },
+    {
+      "name": "no horizontal overflow 421 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":421,\"innerWidth\":421}"
+    },
+    {
+      "name": "no horizontal overflow 421 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":421,\"innerWidth\":421}"
+    },
+    {
+      "name": "no horizontal overflow 421 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":421,\"innerWidth\":421}"
+    },
+    {
+      "name": "no horizontal overflow 421 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":421,\"innerWidth\":421}"
+    },
+    {
+      "name": "no horizontal overflow 420 /",
+      "ok": true,
+      "detail": "{\"scrollWidth\":420,\"innerWidth\":420}"
+    },
+    {
+      "name": "no horizontal overflow 420 /projects/deerflow-agent/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":420,\"innerWidth\":420}"
+    },
+    {
+      "name": "no horizontal overflow 420 /projects/memory-plugin/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":420,\"innerWidth\":420}"
+    },
+    {
+      "name": "no horizontal overflow 420 /projects/forestry-rag/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":420,\"innerWidth\":420}"
+    },
+    {
+      "name": "no horizontal overflow 420 /privacy/",
+      "ok": true,
+      "detail": "{\"scrollWidth\":420,\"innerWidth\":420}"
     },
     {
       "name": "no horizontal overflow 390 /",
@@ -776,22 +1237,32 @@
       "detail": ""
     },
     {
-      "name": "home anchor #main",
+      "name": "skip link is first and points to main",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "all home images loaded",
+      "name": "no skip-link overlap on load",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "cover svgs loaded at source size",
+      "name": "avatar still loaded after scrolling",
       "ok": true,
-      "detail": "[{\"src\":\"/covers/deerflow-agent.svg\",\"w\":1200,\"h\":800},{\"src\":\"/covers/memory-plugin.svg\",\"w\":1200,\"h\":800},{\"src\":\"/covers/forestry-rag.svg\",\"w\":1200,\"h\":800}]"
+      "detail": ""
+    },
+    {
+      "name": "only requested images on home",
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "portrait stacks above hero copy on mobile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile h1 fits inside the page",
       "ok": true,
       "detail": ""
     },
@@ -811,49 +1282,89 @@
       "detail": ""
     },
     {
+      "name": "reduced motion disables page fade",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav Home scrolls to #home",
+      "ok": true,
+      "detail": "top=67 atBottom=false"
+    },
+    {
       "name": "nav Projects scrolls to #projects",
       "ok": true,
-      "detail": "top=92"
+      "detail": "top=78 atBottom=false"
     },
     {
-      "name": "project click navigates to first case study",
+      "name": "nav Notes scrolls to #notes",
+      "ok": true,
+      "detail": "top=78 atBottom=false"
+    },
+    {
+      "name": "nav Journey scrolls to #journey",
+      "ok": true,
+      "detail": "top=78 atBottom=false"
+    },
+    {
+      "name": "nav About scrolls to #about",
+      "ok": true,
+      "detail": "top=78 atBottom=false"
+    },
+    {
+      "name": "nav Contact scrolls to #contact",
+      "ok": true,
+      "detail": "top=425 atBottom=true"
+    },
+    {
+      "name": "project click opens the research case",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "case study canonical",
+      "name": "case canonical",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "case study has contribution layer",
+      "name": "case study has three flow steps",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "case study has outcome layer",
+      "name": "case study has four contributions",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "case study has approach layer",
+      "name": "case study has three result bullets",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "case study reflects new resume description",
+      "name": "case study has six approach details",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "case study reflects the new resume description",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "case study is typographic only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "case study aside is present",
       "ok": true,
       "detail": ""
     },
     {
       "name": "back to all projects scrolls to #projects",
       "ok": true,
-      "detail": "top=92"
-    },
-    {
-      "name": "forestry page removed model-training item",
-      "ok": true,
-      "detail": ""
+      "detail": "top=73"
     },
     {
       "name": "explorer first state",
@@ -886,12 +1397,77 @@
       "detail": ""
     },
     {
+      "name": "notes initially show all three",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notes All category is pressed initially",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Backend filter shows memory note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Backend button is pressed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Engineering Practice filter shows forestry note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "empty category is honest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "clearing filter returns all notes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search finds the memory note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search covers categories case-insensitively",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search empty state is honest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "clearing search restores all notes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "note link opens the project note",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "404 page status",
       "ok": true,
       "detail": ""
     },
     {
       "name": "404 page message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "404 has both plain ways back",
       "ok": true,
       "detail": ""
     },
