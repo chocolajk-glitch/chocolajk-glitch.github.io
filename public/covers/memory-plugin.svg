@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>可插拔通用记忆插件 · 跨会话记忆链路示意</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1E7D9"/>
+      <stop offset="1" stop-color="#E8E4D6"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7A8979"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1060" cy="115" r="250" fill="#E2CDB6" opacity=".58"/>
+  <path d="M0 690 C260 618 450 728 720 680 C900 650 1040 638 1200 680 L1200 800 L0 800Z" fill="#E6D8C3" opacity=".55"/>
+
+  <text x="64" y="68" font-family="ui-monospace, Consolas, monospace" font-size="20" letter-spacing="3" fill="#695F50">02 / MEMORY PLUGIN</text>
+  <text x="64" y="98" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#7C6F5D">跨会话记忆 · 流程示意</text>
+
+  <rect x="64" y="180" width="320" height="168" rx="28" fill="#FBF7EC" stroke="#CABBA4" stroke-width="2"/>
+  <text x="94" y="224" font-family="ui-monospace, Consolas, monospace" font-size="16" letter-spacing="2" fill="#8B7C67">SESSION A</text>
+  <text x="94" y="271" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="#2D3D32">会话结束</text>
+  <text x="94" y="307" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#777363">历史处理结果会随会话切换丢失</text>
+
+  <rect x="834" y="470" width="302" height="168" rx="28" fill="#FBF7EC" stroke="#CABBA4" stroke-width="2"/>
+  <text x="864" y="514" font-family="ui-monospace, Consolas, monospace" font-size="16" letter-spacing="2" fill="#8B7C67">SESSION B</text>
+  <text x="864" y="561" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="#2D3D32">新会话开始</text>
+  <text x="864" y="597" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#777363">接着上次的处理依据继续</text>
+
+  <path d="M384 268 C 410 252, 414 276, 430 296" fill="none" stroke="#7A8979" stroke-width="2.5" stroke-dasharray="6 8" marker-end="url(#arrow)"/>
+  <path d="M782 512 C 802 486, 812 510, 834 530" fill="none" stroke="#7A8979" stroke-width="2.5" stroke-dasharray="6 8" marker-end="url(#arrow)"/>
+
+  <rect x="428" y="192" width="394" height="416" rx="40" fill="#D4C4AC" opacity=".42"/>
+  <rect x="418" y="180" width="394" height="416" rx="40" fill="#38564A"/>
+  <text x="456" y="240" font-family="ui-monospace, Consolas, monospace" font-size="17" letter-spacing="3" fill="#BFD3BE">MEMORY</text>
+  <text x="454" y="318" font-family="Georgia, 'Times New Roman', 'Songti SC', SimSun, serif" font-size="46" fill="#FBF5E8">记住，再想起</text>
+  <text x="456" y="359" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" fill="#C8D8C8">跨会话的记忆写入与召回模块</text>
+
+  <rect x="456" y="400" width="160" height="46" rx="23" fill="#567568"/>
+  <text x="536" y="431" text-anchor="middle" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F7F2E6">写入 · 召回</text>
+  <rect x="630" y="400" width="150" height="46" rx="23" fill="#567568"/>
+  <text x="705" y="431" text-anchor="middle" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F7F2E6">时间衰减</text>
+  <rect x="456" y="463" width="150" height="46" rx="23" fill="#567568"/>
+  <text x="531" y="494" text-anchor="middle" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F7F2E6">冲突检测</text>
+  <rect x="620" y="463" width="160" height="46" rx="23" fill="#567568"/>
+  <text x="700" y="494" text-anchor="middle" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F7F2E6">低价值归档</text>
+
+  <text x="456" y="554" font-family="ui-monospace, Consolas, monospace" font-size="15" fill="#B2C8B7">HISTORY · DECAY · CONFLICT · ARCHIVE</text>
+
+  <text x="1140" y="752" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="200" fill="#F8F1E4" opacity=".55">02</text>
+</svg>

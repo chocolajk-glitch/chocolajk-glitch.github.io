@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description: site.description,
-  applicationName: `${site.name}的作品集`,
+  applicationName: `${site.name}的个人主页`,
   authors: [{ name: site.name }],
   creator: site.name,
   alternates: { canonical: "/" },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "zh_CN",
     url: "/",
-    siteName: `${site.name}的作品集`,
+    siteName: `${site.name}的个人主页`,
     title: site.title,
     description: site.description,
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
+  themeColor: "#f4f0e6",
   colorScheme: "light",
   initialScale: 1,
 };

@@ -15,17 +15,20 @@ export default function NotFound() {
     <>
       <SiteSkipLink />
       <SiteHeader />
-      <main id="main" className="wrap">
-        <section className="case-hero">
-          <Link className="back-link" href="/">
-            ← 返回首页
+      <main id="main" className="wrap legal-page">
+        <Link className="back-link" href="/">
+          ← 返回首页
+        </Link>
+        <p className="eyebrow">404</p>
+        <h1>页面未找到</h1>
+        <p className="lede">
+          这个地址没有对应的页面。可以回到首页查看项目，或者直接给我发邮件。
+        </p>
+        <p className="legal-actions">
+          <Link className="btn btn-primary" href="/">
+            回到首页 <span aria-hidden="true">→</span>
           </Link>
-          <div className="eyebrow">404</div>
-          <h1>页面未找到</h1>
-          <p className="lede">
-            这个地址没有对应的页面。可以回到首页查看项目，或者直接给我发邮件。
-          </p>
-        </section>
+        </p>
       </main>
       <SiteFooter />
     </>

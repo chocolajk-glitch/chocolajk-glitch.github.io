@@ -1,6 +1,15 @@
 import Link from "next/link";
 import { site } from "@/lib/portfolio";
 
+const navItems = [
+  { label: "Home", href: "/#home" },
+  { label: "Projects", href: "/#projects" },
+  { label: "Notes", href: "/#notes" },
+  { label: "Journey", href: "/#journey" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
+];
+
 export function SiteSkipLink() {
   return (
     <a className="skip" href="#main">
@@ -11,32 +20,43 @@ export function SiteSkipLink() {
 
 export function SiteHeader() {
   return (
-    <header className="wrap">
-      <nav className="nav" aria-label="主导航">
+    <header className="site-header">
+      <div className="wrap header-inner">
         <Link className="brand" href="/" aria-label={`${site.name}，回到首页`}>
-          {site.name}
-          <span> / {site.role}</span>
+          <span className="brand-mark" aria-hidden="true">
+            杜
+          </span>
+          <span>{site.name}</span>
         </Link>
-        <div className="nav-links">
-          <Link href="/#work">项目</Link>
-          <Link href="/#about">背景</Link>
-          <a href={`mailto:${site.email}`}>邮箱</a>
-        </div>
-      </nav>
+        <nav className="site-nav" aria-label="主导航">
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              className={item.label === "Contact" ? "nav-contact" : undefined}
+              href={item.href}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+      </div>
     </header>
   );
 }
 
 export function SiteFooter() {
   return (
-    <footer className="wrap footer">
-      <span>© 2026 {site.name} · 中国</span>
-      <div>
-        <a href={site.github} target="_blank" rel="noopener noreferrer">
-          GitHub ↗
-        </a>
-        <a href={`mailto:${site.email}`}>邮箱 ↗</a>
-        <a href="/privacy/">隐私</a>
+    <footer className="site-footer">
+      <div className="wrap footer-inner">
+        <p className="footer-copy">© 2026 {site.name} · 保持好奇，慢慢做。</p>
+        <nav className="footer-links" aria-label="页脚链接">
+          <a href={site.github} target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+          <a href={`mailto:${site.email}`}>Email ↗</a>
+          <a href={site.resume}>Resume</a>
+          <Link href="/privacy/">Privacy</Link>
+        </nav>
       </div>
     </footer>
   );

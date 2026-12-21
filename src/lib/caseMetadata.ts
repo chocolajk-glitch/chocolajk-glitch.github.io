@@ -12,7 +12,7 @@ export function caseMetadata(study: CaseStudy): Metadata {
       type: "article",
       locale: "zh_CN",
       url: path,
-      siteName: `${site.name}的作品集`,
+      siteName: `${site.name}的个人主页`,
       title: `${study.title} | ${site.name}`,
       description: study.metaDescription,
     },

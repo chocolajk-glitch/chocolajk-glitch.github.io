@@ -11,9 +11,9 @@ export const site = {
   github: "https://github.com/chocolajk-glitch",
   resume: "/resume.pdf",
   url: "https://chocolajk-glitch.github.io",
-  title: "杜逸剑 | 软件工程本科生 · AI 应用开发",
+  title: "杜逸剑 | 正在探索 AI 应用开发",
   description:
-    "杜逸剑的求职作品集：AI 应用后端、Agent 开发与 RAG 检索。软件工程本科，预计 2027 年 6 月毕业。",
+    "杜逸剑的个人主页：记录 AI 应用开发的学习、项目与实践。软件工程本科，预计 2027 年 6 月毕业。",
 } as const;
 
 export const intro = {
@@ -25,12 +25,40 @@ export const intro = {
     "求职方向：AI 应用开发、Agent 开发与后端开发 · 2027 届毕业生。",
 };
 
+export const focusAreas = ["Agent & LLM", "RAG 与检索评测", "后端工程"];
+
+export const now = {
+  label: "Now",
+  text: "正在整理项目笔记，继续探索 Agent 记忆、上下文工程与 RAG 检索评测。",
+};
+
+export type NoteTopic = {
+  name: string;
+  description: string;
+};
+
+export const noteTopics: NoteTopic[] = [
+  {
+    name: "Agent & LLM",
+    description: "上下文工程、工具调用、记忆与评测。",
+  },
+  {
+    name: "Backend",
+    description: "Python、API、数据库，以及把服务做稳的小事。",
+  },
+  {
+    name: "Engineering Practice",
+    description: "调试、复盘，以及做项目时踩过的坑。",
+  },
+];
+
 export type HomeProject = {
   number: string;
   slug: string;
   title: string;
   tools: string;
   summary: string;
+  contribution: string;
   status: string;
   sideTitle: string;
   sideText: string;
@@ -44,6 +72,8 @@ export const homeProjects: HomeProject[] = [
     tools: "Python / DeerFlow / LangGraph / FastAPI / MCP",
     summary:
       "面向皮肤检测仪科研场景的 Agent 后端，基于 DeerFlow 二次开发，整合设备测量、访视记录与外部量表，辅助完成数据核对、统计制图及论文方法与结果初稿。",
+    contribution:
+      "Agent 运行时与中间件、多租户授权、上下文工程、MCP 工具沙箱、长任务恢复与数字溯源评测。",
     status: "项目经历 · Agent 后端开发",
     sideTitle: "评测结果",
     sideText:
@@ -56,6 +86,8 @@ export const homeProjects: HomeProject[] = [
     tools: "Python / Agent 记忆 / 持久化 / 时间衰减",
     summary:
       "面向跨会话延续设备排障与业务咨询的通用记忆插件，独立设计记忆写入与召回模块，让 Agent 在会话切换后仍能接上此前的处理依据。",
+    contribution:
+      "独立设计记忆写入与召回模块；实现历史事实持久化、时间衰减、冲突检测与低价值记忆归档。",
     status: "实习项目 · 重庆富沛和科技",
     sideTitle: "实测结果",
     sideText: "在 26 组跨会话任务中，Recall@5 达到 88.4%。",
@@ -67,6 +99,8 @@ export const homeProjects: HomeProject[] = [
     tools: "Python / BM25 / Chroma / RRF / Rerank / FunASR",
     summary:
       "为林业防火共治平台构建多租户混合检索与运维助手，支持向量库与业务库双查、来源追溯与分层评测，并通过 176 道评测题验证运维场景下的表现。",
+    contribution:
+      "主导构建向量库与业务库及混合检索链路；构建分层评测；参与运维 Agent、语音配置交互、巡航规划与模型选型。",
     status: "实习项目 · 重庆富沛和科技",
     sideTitle: "关键指标",
     sideText:
@@ -75,33 +109,53 @@ export const homeProjects: HomeProject[] = [
 ];
 
 export const aboutParagraphs = [
-  "我是杜逸剑，一名软件工程专业的本科生，预计 2027 年 6 月毕业，已通过英语 CET-6。2026 年，我在重庆富沛和科技与杭州小肤科技担任 AI 全栈开发实习生，参与林业智能体、科研 Agent 和业务后端开发。",
-  "在重庆富沛和科技，我负责林业防火共治平台的 AI 功能开发与迭代，工作覆盖跨会话记忆、RAG 检索评测、运维 Agent、语音配置交互与摄像头巡航规划；在杭州小肤科技，我参与特惠耗材商城后端、多模态推理网关、日志排查自动化与第三方 IP 归属地接口治理。",
-  "我的技术栈以 Python 后端、Agent 工作流、RAG 检索与评测为主，也熟悉 Java、FastAPI、Spring Boot、MySQL、Redis、LangGraph 和 DeerFlow。我习惯从真实问题出发，把方案拆成可验证的工程步骤：建立评测基线，定位瓶颈，再回查实际效果。",
+  "我是杜逸剑，一名正在探索 AI 应用开发的计算机专业学生。我的起点是 Python 后端开发，后来逐渐接触到 LLM、Agent 和上下文工程。",
+  "2026 年，我在重庆富沛和科技与杭州小肤科技做过 AI 全栈开发实习：参与林业防火共治平台的记忆插件、RAG 检索与运维 Agent，也参与过商城后端、多模态推理网关和日志排查自动化。",
+  "我习惯把问题拆成可以验证的小步骤：先理解真实场景，再动手实现，最后用评测或状态回查确认结果。这个站点会持续记录我的项目、学习笔记和一些阶段性的思考。",
+  "目前关注的方向是 Agent 架构、上下文工程、RAG 检索与评测，以及后端工程实践。",
 ];
 
-export const timeline = [
+export type TimelineItem = {
+  period: string;
+  label: string;
+  title: string;
+  detail: string;
+  current?: boolean;
+};
+
+export const timeline: TimelineItem[] = [
   {
     period: "2023.09 — 2027.06",
+    label: "教育",
     title: "软件工程 · 本科",
     detail: "本科在读，预计 2027 年 6 月毕业；英语 CET-6。",
   },
   {
     period: "2026.04 — 2026.09",
+    label: "实习",
     title: "重庆富沛和科技 · AI 全栈开发实习生",
     detail:
       "负责林业防火共治平台 AI 功能开发与迭代，工作覆盖记忆插件、RAG 检索、运维 Agent、语音配置交互与摄像头巡航规划。",
   },
   {
     period: "2026.09 — 2026.11",
+    label: "实习",
     title: "杭州小肤科技 · AI 全栈开发实习生",
     detail:
       "参与特惠耗材商城后端迭代，以及多模态推理网关、日志排查自动化与第三方 IP 归属地接口治理。",
   },
+  {
+    period: "至今",
+    label: "现在",
+    title: "继续探索 AI 应用开发",
+    detail:
+      "从 Python 后端出发，继续接触 LLM、Agent 与上下文工程，也把学习过程中的问题和思考记下来。",
+    current: true,
+  },
 ];
 
 export const aboutNote =
-  "以上经历与数据来自我的简历。项目笔记记录了问题背景、实现方式与评测结果；实习项目的代码未公开，可在面谈中进一步交流。";
+  "经历与数据来自我的简历；项目笔记里保留了问题背景、实现方式与评测结果。实习项目的代码未公开，可在面谈中进一步交流。";
 
 export type CaseFact = {
   label: string;
@@ -116,6 +170,11 @@ export type FlowStep = {
 export type ApproachItem = {
   title: string;
   body: string;
+};
+
+export type ContributionItem = {
+  title: string;
+  detail: string;
 };
 
 export type CaseOutcome = {
@@ -136,6 +195,7 @@ export type CaseStudy = {
   figureNote: string;
   problem: string;
   approachIntro: string;
+  contributions: ContributionItem[];
   approach: ApproachItem[];
   outcomeTitle: string;
   outcome: CaseOutcome;
@@ -180,6 +240,28 @@ export const caseStudies: Record<string, CaseStudy> = {
       "皮肤检测仪配套的科研数据分散在设备测量、访视记录与外部量表之间。科研人员需要反复核对数据，再完成统计制图与论文方法和结果初稿；这个过程既需要对齐领域指标定义，也要保证论文中的数字可以回溯到来源。",
     approachIntro:
       "项目基于 DeerFlow 的 Lead Agent 与 ThreadState 二次开发，围绕运行时、授权、工具执行与证据链展开。",
+    contributions: [
+      {
+        title: "Agent 运行时",
+        detail:
+          "基于 DeerFlow 二次开发单 Agent 运行时，按任务阶段装配工具，并通过 Langfuse 记录运行轨迹。",
+      },
+      {
+        title: "多租户与授权",
+        detail:
+          "把服务端核验的授权范围贯穿 MCP 取数、私有知识检索、任务恢复和成果回查。",
+      },
+      {
+        title: "上下文与工具沙箱",
+        detail:
+          "用渐进式 Skill 组织任务上下文，把分析执行放进隔离的 Docker 沙箱。",
+      },
+      {
+        title: "长任务与数字溯源",
+        detail:
+          "用 LangGraph 检查点支持人工确认、失败重试与成果复用，建立论文数字到数据版本的引用链。",
+      },
+    ],
     approach: [
       {
         title: "Agent Harness 与中间件",
@@ -260,6 +342,26 @@ export const caseStudies: Record<string, CaseStudy> = {
       "在设备排障与业务咨询中，历史处理结果会随会话切换而丢失。用户不得不重复描述问题，Agent 也可能反复给出相同的排查步骤。",
     approachIntro:
       "项目设计了独立的记忆写入与召回模块，作为可插拔插件接入，为跨会话任务提供连续的处理依据。",
+    contributions: [
+      {
+        title: "写入与召回",
+        detail:
+          "设计独立的记忆写入与召回模块，让历史处理结果可以跨会话使用。",
+      },
+      {
+        title: "持久化历史事实",
+        detail: "保存已经形成的处理结果，为后续对话提供可用的依据。",
+      },
+      {
+        title: "时效与冲突",
+        detail:
+          "结合时间衰减和冲突检测，让召回考虑时效性，也避免矛盾信息直接进入对话。",
+      },
+      {
+        title: "低价值记忆归档",
+        detail: "对低价值记忆进行归档，控制记忆集合的规模与质量。",
+      },
+    ],
     approach: [
       {
         title: "记忆写入与召回",
@@ -322,6 +424,33 @@ export const caseStudies: Record<string, CaseStudy> = {
       "林区值守人员的日常工作依赖 Excel 和文档查阅故障处理流程，知识分散且查阅成本高；同时，不同场景的查询意图差异大，需要可度量的检索链路来判断召回与排序是否可靠。",
     approachIntro:
       "围绕底层 RAG、检索评测与运维 Agent，搭建了一条可度量、可回溯的处理链路。",
+    contributions: [
+      {
+        title: "三层混合检索",
+        detail:
+          "主导构建向量库与业务库，实现租户知识库隔离查询与 BM25 + Chroma 向量 + RRF 检索链路。",
+      },
+      {
+        title: "分层评测与优化",
+        detail:
+          "构建 Public Benchmark 与业务语料分层评测，做 Candidate / Ranking Miss Attribution 分析并优化 Rerank。",
+      },
+      {
+        title: "运维 Agent",
+        detail:
+          "整合 156 条业务知识，支持自然语言检索、多轮补充和来源追溯。",
+      },
+      {
+        title: "语音配置与巡航规划",
+        detail:
+          "把自然语言需求转换为配置查询与修改；结合 ONVIF PTZ 与天空分割生成摄像头巡航预置位。",
+      },
+      {
+        title: "模型训练与选型",
+        detail:
+          "参与 YOLO 模型训练与语义分割模型选型，对比 SegFormer 与 SegNext 的 mIoU。",
+      },
+    ],
     approach: [
       {
         title: "混合检索与多租户隔离",

@@ -1,0 +1,244 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "console": [],
+  "pages": {
+    "home-desktop": {
+      "status": 200,
+      "title": "杜逸剑 | 正在探索 AI 应用开发",
+      "scrollHeight": 5320,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "你好，我是杜逸剑。",
+      "metrics": {
+        "hero": {
+          "x": 0,
+          "y": 77,
+          "w": 1440,
+          "h": 606
+        },
+        "heroGrid": {
+          "x": 160,
+          "y": 149,
+          "w": 1120,
+          "h": 397
+        },
+        "portrait": {
+          "x": 990,
+          "y": 145,
+          "w": 293,
+          "h": 293
+        },
+        "now": {
+          "x": 962,
+          "y": 413,
+          "w": 260,
+          "h": 133
+        },
+        "heroFoot": {
+          "x": 160,
+          "y": 600,
+          "w": 1120,
+          "h": 83
+        },
+        "projects": {
+          "x": 0,
+          "y": 683,
+          "w": 1440,
+          "h": 1688
+        },
+        "projectCards": [
+          {
+            "w": 1120,
+            "h": 525
+          },
+          {
+            "w": 548,
+            "h": 839
+          },
+          {
+            "w": 548,
+            "h": 839
+          }
+        ],
+        "notes": {
+          "x": 160,
+          "y": 2402,
+          "w": 1120,
+          "h": 598
+        },
+        "journey": {
+          "x": 0,
+          "y": 3096,
+          "w": 1440,
+          "h": 999
+        },
+        "about": {
+          "x": 0,
+          "y": 4094,
+          "w": 1440,
+          "h": 703
+        },
+        "contact": {
+          "x": 160,
+          "y": 4819,
+          "w": 1120,
+          "h": 335
+        },
+        "h1Size": "78px",
+        "h2Size": "48px",
+        "bodyBg": "rgb(244, 240, 230)"
+      }
+    },
+    "deerflow-desktop": {
+      "status": 200,
+      "title": "皮肤影像科研智能体 | 杜逸剑",
+      "scrollHeight": 3112,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "皮肤影像科研智能体"
+    },
+    "memory-desktop": {
+      "status": 200,
+      "title": "可插拔通用记忆插件 | 杜逸剑",
+      "scrollHeight": 2546,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "可插拔通用记忆插件"
+    },
+    "forestry-desktop": {
+      "status": 200,
+      "title": "林业智能体 RAG 与运维助手 | 杜逸剑",
+      "scrollHeight": 3677,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "林业智能体 RAG 与运维助手"
+    },
+    "privacy-desktop": {
+      "status": 200,
+      "title": "隐私 | 杜逸剑",
+      "scrollHeight": 1000,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1": "隐私"
+    },
+    "home-mobile": {
+      "status": 200,
+      "title": "杜逸剑 | 正在探索 AI 应用开发",
+      "scrollHeight": 7427,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "你好，我是杜逸剑。",
+      "metrics": {
+        "hero": {
+          "x": 0,
+          "y": 103,
+          "w": 390,
+          "h": 726
+        },
+        "heroGrid": {
+          "x": 16,
+          "y": 131,
+          "w": 358,
+          "h": 520
+        },
+        "portrait": {
+          "x": 16,
+          "y": 131,
+          "w": 100,
+          "h": 100
+        },
+        "now": {
+          "x": 128,
+          "y": 131,
+          "w": 246,
+          "h": 100
+        },
+        "heroFoot": {
+          "x": 16,
+          "y": 679,
+          "w": 358,
+          "h": 150
+        },
+        "projects": {
+          "x": 0,
+          "y": 829,
+          "w": 390,
+          "h": 2713
+        },
+        "projectCards": [
+          {
+            "w": 358,
+            "h": 799
+          },
+          {
+            "w": 358,
+            "h": 703
+          },
+          {
+            "w": 358,
+            "h": 834
+          }
+        ],
+        "notes": {
+          "x": 16,
+          "y": 3600,
+          "w": 358,
+          "h": 850
+        },
+        "journey": {
+          "x": 0,
+          "y": 4508,
+          "w": 390,
+          "h": 1123
+        },
+        "about": {
+          "x": 0,
+          "y": 5631,
+          "w": 390,
+          "h": 1081
+        },
+        "contact": {
+          "x": 16,
+          "y": 6770,
+          "w": 358,
+          "h": 467
+        },
+        "h1Size": "39.39px",
+        "h2Size": "32px",
+        "bodyBg": "rgb(244, 240, 230)"
+      }
+    },
+    "deerflow-mobile": {
+      "status": 200,
+      "title": "皮肤影像科研智能体 | 杜逸剑",
+      "scrollHeight": 4577,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "皮肤影像科研智能体"
+    },
+    "memory-mobile": {
+      "status": 200,
+      "title": "可插拔通用记忆插件 | 杜逸剑",
+      "scrollHeight": 3705,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "可插拔通用记忆插件"
+    },
+    "forestry-mobile": {
+      "status": 200,
+      "title": "林业智能体 RAG 与运维助手 | 杜逸剑",
+      "scrollHeight": 5231,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "林业智能体 RAG 与运维助手"
+    },
+    "privacy-mobile": {
+      "status": 200,
+      "title": "隐私 | 杜逸剑",
+      "scrollHeight": 1149,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1": "隐私"
+    }
+  }
+}

@@ -9,7 +9,7 @@ import { site } from "@/lib/portfolio";
 
 export const metadata: Metadata = {
   title: "隐私",
-  description: `${site.name}的个人作品集隐私说明。`,
+  description: `${site.name}的个人主页隐私说明。`,
   alternates: { canonical: "/privacy/" },
 };
 
@@ -18,15 +18,14 @@ export default function PrivacyPage() {
     <>
       <SiteSkipLink />
       <SiteHeader />
-      <main id="main" className="wrap">
-        <section className="case-hero">
-          <Link className="back-link" href="/">
-            ← 返回首页
-          </Link>
-          <h1>隐私</h1>
-          <p className="lede">本站没有账号、联系表单，也不需要麦克风权限。</p>
-        </section>
-        <article className="case-main privacy-body">
+      <main id="main" className="wrap legal-page">
+        <Link className="back-link" href="/">
+          ← 返回首页
+        </Link>
+        <p className="eyebrow">Privacy</p>
+        <h1>隐私</h1>
+        <p className="lede">本站没有账号、联系表单，也不需要麦克风权限。</p>
+        <article className="legal-body">
           <h2>本站做什么</h2>
           <p>
             这是一个个人作品集网站，不使用自定义统计、广告追踪或访客数据库。页面中的交互内容只在浏览器本地运行，不会连接语音或 AI 服务。
