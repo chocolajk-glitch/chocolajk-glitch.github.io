@@ -241,3 +241,8 @@
 .modal p { margin:14px 0; color:#ccc; line-height:1.9; }
 .modal button:first-child { float:right; font-size:20px; padding:0 6px; }
 .modal button:not(:first-child) { display:block; margin-top:10px; background:#ffffff0d; }
+.sidebar .project:not([aria-current=true]) { background:transparent; color:#c9c8c7; }
+.sidebar .project[aria-current=true] { background:#ffffff12; }
+.sidebar .example { font-size:13px; line-height:1.6; color:#dedddb; }
+.sidebar .example, .sidebar .project { justify-content:flex-start; }
+.welcome .quick { margin-top:16px; color:#c8c8c8; font-size:13px; }
