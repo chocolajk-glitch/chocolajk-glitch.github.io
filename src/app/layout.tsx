@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   creator: site.name,
   alternates: { canonical: "/" },
   icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    icon: [{ url: "/favicon.svg?v=2", type: "image/svg+xml" }],
   },
   openGraph: {
     type: "website",
