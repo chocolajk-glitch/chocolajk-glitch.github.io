@@ -68,10 +68,10 @@ export const homeProjects: HomeProject[] = [
   {
     number: "01",
     slug: "deerflow-agent",
-    title: "皮肤影像科研智能体",
+    title: "颜佳ai科研版",
     tools: "Python / DeerFlow / LangGraph / FastAPI / MCP",
     summary:
-      "面向皮肤检测仪科研场景的 Agent 后端，基于 DeerFlow 二次开发，整合设备测量、访视记录与外部量表，辅助完成数据核对、统计制图及论文方法与结果初稿。",
+      "整合颜佳ai皮肤检测仪的皮肤面谱数据与多源科研资料，通过科研智能体帮助科研人员完成数据核查、统计分析和论文撰写，并保留可回查的证据链，提高科研数据整理与论文产出效率。",
     contribution:
       "Agent 运行时与中间件、多租户授权、上下文工程、MCP 工具沙箱、长任务恢复与数字溯源评测。",
     status: "项目经历 · Agent 后端开发",
@@ -100,7 +100,7 @@ export const homeProjects: HomeProject[] = [
     summary:
       "为林业防火共治平台构建多租户混合检索与运维助手，支持向量库与业务库双查、来源追溯与分层评测，并通过 176 道评测题验证运维场景下的表现。",
     contribution:
-      "主导构建向量库与业务库及混合检索链路；构建分层评测；参与运维 Agent、语音配置交互、巡航规划与模型选型。",
+      "主导构建向量库与业务库及混合检索链路；构建分层评测；参与运维 Agent、语音配置交互与巡航规划。",
     status: "实习项目 · 重庆富沛和科技",
     sideTitle: "关键指标",
     sideText:
@@ -110,7 +110,7 @@ export const homeProjects: HomeProject[] = [
 
 export const aboutParagraphs = [
   "我是杜逸剑，一名正在探索 AI 应用开发的计算机专业学生。我的起点是 Python 后端开发，后来逐渐接触到 LLM、Agent 和上下文工程。",
-  "2026 年，我在重庆富沛和科技与杭州小肤科技做过 AI 全栈开发实习：参与林业防火共治平台的记忆插件、RAG 检索与运维 Agent，也参与过商城后端、多模态推理网关和日志排查自动化。",
+  "2026 年，我在重庆富沛和科技与杭州小肤科技做过 AI 全栈开发实习：在林业防火共治平台参与记忆插件、RAG 检索与运维 Agent 的开发，也参与公司内部人员 AI 提效工具；在颜佳ai生美/科研版和特惠耗材商城参与后端开发，以及多模态推理网关和日志排查自动化。",
   "我习惯把问题拆成可以验证的小步骤：先理解真实场景，再动手实现，最后用评测或状态回查确认结果。这个站点会持续记录我的项目、学习笔记和一些阶段性的思考。",
   "目前关注的方向是 Agent 架构、上下文工程、RAG 检索与评测，以及后端工程实践。",
 ];
@@ -135,14 +135,14 @@ export const timeline: TimelineItem[] = [
     label: "实习",
     title: "重庆富沛和科技 · AI 全栈开发实习生",
     detail:
-      "负责林业防火共治平台 AI 功能开发与迭代，工作覆盖记忆插件、RAG 检索、运维 Agent、语音配置交互与摄像头巡航规划。",
+      "负责林业防火共治平台的功能模块与公司内部人员 AI 提效工具的开发与迭代，工作覆盖记忆插件、RAG 检索、运维 Agent、语音配置交互与摄像头巡航规划。",
   },
   {
-    period: "2026.09 — 2026.11",
+    period: "2026.09 — 2026.12",
     label: "实习",
     title: "杭州小肤科技 · AI 全栈开发实习生",
     detail:
-      "参与特惠耗材商城后端迭代，以及多模态推理网关、日志排查自动化与第三方 IP 归属地接口治理。",
+      "参与颜佳ai生美/科研版、特惠耗材商城买家端和运营后台的后端开发，承担业务需求迭代与线上问题排查；也参与多模态推理网关、日志排查自动化与第三方 IP 归属地接口治理。",
   },
   {
     period: "至今",
@@ -215,12 +215,12 @@ export const caseStudies: Record<string, CaseStudy> = {
   "deerflow-agent": {
     slug: "deerflow-agent",
     eyebrow: "Python / Agent 后端 / 科研场景",
-    title: "皮肤影像科研智能体",
-    lede: "面向皮肤检测仪配套的科研场景，基于 DeerFlow 二次开发的 Agent 后端，整合设备测量、访视记录与外部量表，辅助科研人员完成数据核对、统计制图及论文方法与结果初稿。",
+    title: "颜佳ai科研版",
+    lede: "整合颜佳ai皮肤检测仪的皮肤面谱数据与多源科研资料，通过科研智能体帮助科研人员完成数据核查、统计分析和论文撰写，并保留可回查的证据链，提高科研数据整理与论文产出效率。",
     metaDescription:
-      "基于 DeerFlow 二次开发的皮肤影像科研智能体后端，覆盖 Agent Harness、多租户授权、渐进式 Skill、MCP 工具沙箱与长任务恢复。",
+      "基于 DeerFlow 二次开发的颜佳ai科研版 Agent 后端，整合皮肤面谱数据与多源科研资料，覆盖数据核查、统计分析、论文撰写、可回查证据链与长任务恢复。",
     facts: [
-      { label: "项目", value: "皮肤影像科研智能体（DeerFlow 二次开发）" },
+      { label: "项目", value: "颜佳ai科研版" },
       {
         label: "技术栈",
         value:
@@ -230,14 +230,14 @@ export const caseStudies: Record<string, CaseStudy> = {
     ],
     figureCaption: "科研工作流",
     flow: [
-      { title: "数据核查", detail: "设备测量 · 访视记录 · 外部量表" },
-      { title: "统计与制图", detail: "结构化 MCP 工具 · 沙箱分析" },
-      { title: "论文初稿", detail: "数字溯源 · 引用校验 · 人工确认" },
+      { title: "数据核查", detail: "皮肤面谱数据 · 多源科研资料" },
+      { title: "统计与分析", detail: "结构化 MCP 工具 · 沙箱分析" },
+      { title: "论文撰写", detail: "数字溯源 · 引用校验 · 人工确认" },
     ],
     figureNote:
       "按任务阶段装配工具与 Skill；长任务通过 LangGraph 检查点恢复，关键数字可回查。",
     problem:
-      "皮肤检测仪配套的科研数据分散在设备测量、访视记录与外部量表之间。科研人员需要反复核对数据，再完成统计制图与论文方法和结果初稿；这个过程既需要对齐领域指标定义，也要保证论文中的数字可以回溯到来源。",
+      "颜佳ai皮肤检测仪的皮肤面谱数据与多源科研资料，需要被用于数据核查、统计分析和论文撰写。科研人员还要保留一条可回查的证据链，确保论文里的数字和引用能追溯回来源。",
     approachIntro:
       "项目基于 DeerFlow 的 Lead Agent 与 ThreadState 二次开发，围绕运行时、授权、工具执行与证据链展开。",
     contributions: [
@@ -298,7 +298,7 @@ export const caseStudies: Record<string, CaseStudy> = {
         "24 个故障注入用例中，23 个通过恢复验证。",
       ],
       closing:
-        "下一步可以继续扩展设备类型、量表范围与真实科研场景覆盖，并补充更多长任务故障恢复用例。",
+        "下一步可以继续扩展皮肤面谱数据与多源科研资料覆盖，并补充更多长任务故障恢复用例。",
     },
     tags: [
       "Python",
@@ -445,11 +445,6 @@ export const caseStudies: Record<string, CaseStudy> = {
         detail:
           "把自然语言需求转换为配置查询与修改；结合 ONVIF PTZ 与天空分割生成摄像头巡航预置位。",
       },
-      {
-        title: "模型训练与选型",
-        detail:
-          "参与 YOLO 模型训练与语义分割模型选型，对比 SegFormer 与 SegNext 的 mIoU。",
-      },
     ],
     approach: [
       {
@@ -471,10 +466,6 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         title: "摄像头自适应巡航规划",
         body: "结合 ONVIF PTZ 控制与天空分割反馈，通过俯仰角二分搜索和变焦兜底，生成 8 个水平方位 × 3 个垂直层级、共 24 个预置位，逐点校验天空占比 ≤ 30% 的约束，并在 5 台摄像头上完成实机验证。",
-      },
-      {
-        title: "模型训练与选型",
-        body: "参与公司 YOLO 模型训练与语义分割模型选型，通过 mIoU 对比 SegFormer（0.877）与 SegNext（0.881）在同一批测试集上的分割效果。",
       },
     ],
     outcomeTitle: "评测结果与下一步",

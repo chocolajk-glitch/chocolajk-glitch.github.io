@@ -24,7 +24,7 @@
 | 路径 | 内容 |
 | --- | --- |
 | `/` | 首页（上列六个区块） |
-| `/projects/deerflow-agent/` | 皮肤影像科研智能体（DeerFlow 二次开发） |
+| `/projects/deerflow-agent/` | 颜佳ai科研版（DeerFlow 二次开发） |
 | `/projects/memory-plugin/` | 可插拔通用记忆插件 |
 | `/projects/forestry-rag/` | 林业智能体 RAG 与运维助手（含检索链路交互） |
 | `/privacy/` | 隐私说明 |
