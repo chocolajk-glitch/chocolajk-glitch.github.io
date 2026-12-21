@@ -1,0 +1,24 @@
+.feature, .inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent-ink);
+  margin-top: 14px;
+  font-size: 15px;
+}
+.feature {
+  display: flex;
+  padding: 16px 18px;
+  background: #f4eae2;
+  margin-bottom: 26px;
+  border-radius: 8px;
+}
+.feature span { flex: 1; color: var(--foreground); }
+.feature strong { white-space: nowrap; }
+.feature:hover { background: #f0e2d7; }
+.inline:hover { text-decoration: underline; }
+@media(max-width: 540px) {
+  .feature { flex-wrap: wrap; }
+  .feature span { flex-basis: 80%; }
+  .feature strong { margin-left: 31px; }
+}

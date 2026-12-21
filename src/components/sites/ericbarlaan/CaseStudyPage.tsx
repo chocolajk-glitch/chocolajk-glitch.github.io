@@ -1,3 +1,4 @@
+import { DemoLink } from "./DemoLink";
 import Link from "next/link";
 import type { CaseStudy } from "@/lib/portfolio";
 import { getCaseStudy } from "@/lib/portfolio";
@@ -29,6 +30,7 @@ export function CaseStudyPage({ study }: CaseStudyPageProps) {
               <h1 className="case-title">{study.title}</h1>
               <p className="case-lede">{study.lede}</p>
 
+              {study.slug === "deerflow-agent" && <DemoLink featured />}
               <ul className="case-tags" aria-label="技术标签">
                 {study.tags.map((tag) => (
                   <li key={tag}>{tag}</li>

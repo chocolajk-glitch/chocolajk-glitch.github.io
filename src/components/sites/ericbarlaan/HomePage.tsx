@@ -1,3 +1,4 @@
+import { DemoLink } from "./DemoLink";
 import Image from "next/image";
 import Link from "next/link";
 import { aboutNote, aboutParagraphs, focusAreas, homeProjects, intro, noteCategories, notes, now, site, timeline } from "@/lib/portfolio";
@@ -113,6 +114,7 @@ export function HomePage() {
                       <h3 className="project-title">
                         <Link href={href}>{project.title}</Link>
                       </h3>
+                      {project.slug === "deerflow-agent" && <DemoLink />}
                       <p className="project-summary">{project.summary}</p>
                       <p className="project-contribution">
                         <span className="meta-label">我的参与</span>
@@ -148,6 +150,7 @@ export function HomePage() {
               title="笔记"
               lead="技术学习与实践记录。先把已经整理好的项目笔记放在这里，新的内容慢慢补。"
             />
+            <DemoLink featured />
             <NotesNotebook notes={notes} categories={noteCategories} />
           </div>
         </section>
