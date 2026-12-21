@@ -1,8 +1,18 @@
 # 杜逸剑 · 个人主页
 
-一个 Warm Minimalism 风格的个人主页，用来展示项目、学习和成长，也服务于 2027 届校招与实习求职。
+一个 Editorial Design 风格的个人主页与技术笔记本。以纸张、墨水与少量砖红构建阅读层次，服务于 2027 届校招与实习求职。
 
 **在线访问：** https://chocolajk-glitch.github.io/
+
+## 设计方向
+
+第三版把网页从“产品官网”式的卡片排版，改成了编辑式个人刊物：
+
+- 暖纸底色、墨色正文、单一砖红强调色。
+- 大字号姓名作为首屏主体；小头像、近况与链接自然嵌入版面。
+- 章节编号、细分隔线、留白和字号差异取代大面积卡片。
+- 项目与 Notes 都以文字列表为主；不依赖装饰图片或动画制造层次。
+- 保留单栏或轻量双栏；页面最大内容宽度 900px，正文行宽约 680–760px。
 
 ## 首页结构
 
@@ -10,14 +20,14 @@
 
 `Home` / `Projects` / `Notes` / `Journey` / `About` / `Contact`
 
-- **Home**：个人介绍、头像、近况卡片、正在探索的方向
-- **Projects**：三个真实项目，包含结构示意封面、简介、我的参与和结果
-- **Notes**：Agent & LLM、Backend、Engineering Practice 三个主题；完整文章尚未发布，先列出已整理的项目笔记
-- **Journey**：教育、两段实习与当前探索方向的成长时间线
-- **About**：自然版个人介绍、教育 / 英语 / 方向信息
-- **Contact**：邮箱、GitHub、简历下载
+- **Home**：大字号姓名、简洁自述、小头像、NOW 近况、毕业时间与求职方向、GitHub / Email / 简历入口
+- **Projects**：三个真实项目的编辑式列表（编号、类型、标题、摘要、我的参与、技术、结果、详情入口）
+- **Notes**：左侧分类索引 + 右侧搜索与三篇项目笔记；支持分类筛选与关键词搜索
+- **Journey**：四条日期行（教育、两段实习、现在），无彩色节点或进度条
+- **About**：教育 / 英语 / 方向事实条、四段自述与正在探索的方向
+- **Contact**：单行大字号邮箱链接 + GitHub / 简历纯文字链接
 
-项目详情页采用分层阅读：背景 → 我的贡献 → 结果 → 技术实现细节。
+项目详情页保持同样语言：`01 / 背景` → `02 / 我的贡献` → `03 / 结果` → `04 / 技术细节`，旁边是 About this note 与相关链接。
 
 ## 路由
 
@@ -28,8 +38,7 @@
 | `/projects/memory-plugin/` | 可插拔通用记忆插件 |
 | `/projects/forestry-rag/` | 林业智能体 RAG 与运维助手（含检索链路交互） |
 | `/privacy/` | 隐私说明 |
-| `/resume.pdf` | 简历 PDF |
-| `/covers/*.svg` | 三张自绘项目结构示意图 |
+| `/resume.pdf` | 简历 PDF（2026.12 版） |
 
 ## 本地运行
 
@@ -48,39 +57,46 @@ npm run check    # lint + typecheck + 静态导出构建
 大部分文案集中在 [`src/lib/portfolio.ts`](src/lib/portfolio.ts)：
 
 - `site`：姓名、邮箱、GitHub、简历路径、站点标题与描述
-- `intro`：首屏的标题、两段介绍和求职方向
-- `now` / `focusAreas`：首屏「最近在做」和关注方向
-- `homeProjects`：首页项目卡片（简介、我的参与、结果、工具、状态）
-- `noteTopics`：Notes 的三个分类与说明
+- `intro`：首屏自述、毕业时间与求职方向
+- `now` / `focusAreas`：首屏 NOW 行与 About 的正在探索
+- `homeProjects`：项目列表的摘要、我的参与、结果、工具、状态
+- `notes` / `noteCategories`：Notes 条目（日期、标题、摘要、分类、链接）与四个分类
 - `aboutParagraphs` / `timeline` / `aboutNote`：About 与 Journey
-- `caseStudies`：三个项目详情页的全部内容，含 `contributions`（贡献摘要）和 `approach`（技术细节）
+- `caseStudies`：三个项目详情页的全部内容，含 `contributions` 与 `approach`
+- `flow` / `figureNote`：详情页里的流程示意（纯文字排版）
 
 页面与样式：
 
-- [`src/components/sites/ericbarlaan/`](src/components/sites/ericbarlaan/)：首页、项目笔记、页头页脚、检索链路组件
-- [`src/app/globals.css`](src/app/globals.css)：Warm Minimalism 设计变量、组件样式、响应式与动效
-- [`public/avatar.jpg`](public/avatar.jpg)：首页头像（桌面 286px，移动端 100px）
-- [`public/covers/`](public/covers/)：项目结构示意 SVG（1200×800）
+- [`src/components/sites/ericbarlaan/HomePage.tsx`](src/components/sites/ericbarlaan/HomePage.tsx)：首页六个区块
+- [`src/components/sites/ericbarlaan/NotesNotebook.tsx`](src/components/sites/ericbarlaan/NotesNotebook.tsx)：客户端的分类筛选与搜索
+- [`src/components/sites/ericbarlaan/CaseStudyPage.tsx`](src/components/sites/ericbarlaan/CaseStudyPage.tsx)：项目详情的编辑式长文
+- [`src/components/sites/ericbarlaan/SiteChrome.tsx`](src/components/sites/ericbarlaan/SiteChrome.tsx)：页头、页脚、跳到正文
+- [`src/app/globals.css`](src/app/globals.css)：第三版设计变量、排版、响应式与动效
+- [`public/avatar.jpg`](public/avatar.jpg)：首页头像（桌面 146px，移动端 104px）
 - [`public/resume.pdf`](public/resume.pdf)：简历文件
-- [`public/favicon.svg`](public/favicon.svg) / [`public/favicon.ico`](public/favicon.ico)：站点图标
+- [`public/favicon.svg`](public/favicon.svg) / [`public/favicon.ico`](public/favicon.ico)：墨底、纸白字与砖红底线的站点图标
 
 修改后本地运行 `npm run check`，确认构建通过即可。
 
 ## 视觉系统
 
-- 背景 `#f4f0e6`，纸感卡片 `#fbf8f1`，深灰正文 `#1f2621`
-- 强调色：低饱和鼠尾草绿 `#406553`；辅助陶土色 `#ae6b4c`
-- 正文：系统无衬线体；大标题：Georgia / 宋体类衬线回退
-- 最大内容宽度 1120px；断点：1100 / 960 / 900 / 820 / 700 / 620 / 560px
-- 动效：首屏渐入、项目卡悬停上浮与封面轻微放大；`prefers-reduced-motion` 下关闭
-- 首页和项目详情都已在 320px–1440px 多个宽度检查，无横向溢出
+- 纸底 `#F7F6F2`，墨色 `#252522`，浅灰字 `#88847D`，砖红 `#B45F48`，细线 `#E7E3DA`，surface `#F1EFE9`
+- 为小字号文字额外使用更深的 `--muted-strong` 与 `--accent-ink`，保证对比度
+- 中文正文：系统无衬线体；英文装饰字：Georgia / Iowan Old Style 衬线；编号与日期：等宽字体
+- 中文正文 15–18px、1.75–1.9 行高；首屏姓名最大 142px，章节标题 30–44px
+- 版心：内容最大 900px；`wrap` 最大 980px，含左右留白
+- 响应式断点：860 / 800 / 720 / 640 / 560 / 420 / 360px
+- 动效：0.43s 页面淡入、链接下划线/颜色、项目与笔记悬停时的轻微位移；`prefers-reduced-motion` 下关闭
+- 无渐变、无阴影、无圆角卡片、无胶囊技能标签、无背景色分区
 
 ## 内容边界
 
 - 所有经历、指标与项目信息来自杜逸剑的简历或本人提供的自述。
-- Notes 不编造文章；没有完整文章时显示「整理中」和真实存在的项目笔记。
-- Journey 的「现在」只复述用户提供的学习方向，没有虚构时间或成果。
-- 未确认的个人爱好、照片、项目截图没有加入。
+- Notes 只有三篇真实存在的项目笔记，链接到对应的项目详情页；没有编造完整文章。
+- `Reading & Thoughts` 分类保留为空状态，等待真实内容。
+- Notes 的日期统一写为 `2026.12`（项目笔记整理并上站的月份）。
+- 没有添加未经确认的爱好、生活照或项目截图；项目详情中的流程说明仅由已有 `flow` 数据排版而成。
+- v2 的自绘装饰封面已移除，避免用示意图片填充页面。
 
 ## 部署
 
@@ -95,7 +111,8 @@ npm run check    # lint + typecheck + 静态导出构建
 ## 来源与说明
 
 - 第一版版式参考 [Eric Barlaan 的公开作品集](https://ericbarlaan.com/)；文案、身份与经历来自杜逸剑的简历。
-- 第二版（2026-12-21）为独立的 **Warm Minimalism** 设计重构，保留原项目结构与真实内容。设计记录见 [`docs/research/ericbarlaan/v2-design.md`](docs/research/ericbarlaan/v2-design.md)。
+- 第二版（2026-12-21）为 Warm Minimalism 设计重构，记录见 [`docs/research/ericbarlaan/v2-design.md`](docs/research/ericbarlaan/v2-design.md)。
+- 第三版（2026-12-21）为 Editorial Design 的视觉重构，分析、改动与验收记录见 [`docs/research/ericbarlaan/v3-design.md`](docs/research/ericbarlaan/v3-design.md)。
 - 原站 Baymax 项目笔记的“状态按钮”交互，在林业智能体笔记页对应为“混合检索链路”分层说明组件。
 - `scripts/flatten-static-segment-cache.mjs` 用于修复 Next.js 16 在 Windows 上静态导出 RSC segment 文件路径的已知兼容问题；Linux 构建时是空操作。
 - 模板：基于 `JCodesMore/ai-website-cloner-template`（MIT）。

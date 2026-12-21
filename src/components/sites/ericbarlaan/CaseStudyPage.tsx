@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { CaseStudy } from "@/lib/portfolio";
 import { getCaseStudy } from "@/lib/portfolio";
@@ -18,35 +17,23 @@ export function CaseStudyPage({ study }: CaseStudyPageProps) {
       <SiteHeader />
       <main id="main">
         <article>
-          <header className="case-hero">
+          <header className="case-head">
             <div className="wrap">
-              <Link className="back-link" href="/#projects">
-                ← 全部项目
-              </Link>
-
-              <div className="case-hero-grid">
-                <div>
-                  <p className="case-kicker">{study.eyebrow}</p>
-                  <h1>{study.title}</h1>
-                  <p className="case-lede">{study.lede}</p>
-                  <ul className="tag-list" aria-label="技术标签">
-                    {study.tags.map((tag) => (
-                      <li key={tag}>{tag}</li>
-                    ))}
-                  </ul>
-                </div>
-
-                <figure className="case-cover">
-                  <Image
-                    src={`/covers/${study.slug}.svg`}
-                    alt={`${study.title}的结构示意图`}
-                    width={1200}
-                    height={800}
-                    sizes="(max-width: 900px) 100vw, 440px"
-                  />
-                  <figcaption>结构示意 · 非界面截图</figcaption>
-                </figure>
+              <div className="case-topline">
+                <Link className="back-link" href="/#projects">
+                  ← 全部项目
+                </Link>
+                <p className="case-eyebrow">{study.eyebrow}</p>
               </div>
+
+              <h1 className="case-title">{study.title}</h1>
+              <p className="case-lede">{study.lede}</p>
+
+              <ul className="case-tags" aria-label="技术标签">
+                {study.tags.map((tag) => (
+                  <li key={tag}>{tag}</li>
+                ))}
+              </ul>
 
               <dl className="case-facts">
                 {study.facts.map((fact) => (
@@ -59,35 +46,54 @@ export function CaseStudyPage({ study }: CaseStudyPageProps) {
             </div>
           </header>
 
-          <div className="wrap case-body">
+          <div className="wrap case-layout">
             <div className="case-main">
-              <section className="case-block">
-                <span className="case-block-num">01 / 背景</span>
+              <section className="case-section">
+                <p className="case-section-label">01 / 背景</p>
                 <h2>问题是什么</h2>
                 <p className="case-problem">{study.problem}</p>
+
+                <figure className="case-flow">
+                  <figcaption className="case-flow-caption">
+                    <span className="meta-label">流程示意</span>
+                    {study.figureCaption}
+                  </figcaption>
+                  <ol>
+                    {study.flow.map((step, index) => (
+                      <li key={step.title}>
+                        <span className="flow-number">{String(index + 1).padStart(2, "0")}</span>
+                        <h3>{step.title}</h3>
+                        <p>{step.detail}</p>
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="case-flow-note">{study.figureNote}</p>
+                </figure>
               </section>
 
-              <section className="case-block">
-                <span className="case-block-num">02 / 我的贡献</span>
+              <section className="case-section">
+                <p className="case-section-label">02 / 我的贡献</p>
                 <h2>我做了什么</h2>
                 <p>{study.approachIntro}</p>
-                <div className="contribution-grid">
+                <ol className="contribution-list">
                   {study.contributions.map((item, index) => (
-                    <div className="contribution-card" key={item.title}>
-                      <span className="contribution-no">
+                    <li className="contribution-item" key={item.title}>
+                      <span className="contribution-number">
                         {String(index + 1).padStart(2, "0")}
                       </span>
-                      <h3>{item.title}</h3>
-                      <p>{item.detail}</p>
-                    </div>
+                      <div>
+                        <h3>{item.title}</h3>
+                        <p>{item.detail}</p>
+                      </div>
+                    </li>
                   ))}
-                </div>
+                </ol>
               </section>
 
-              <section className="case-block">
-                <span className="case-block-num">03 / 结果</span>
+              <section className="case-section">
+                <p className="case-section-label">03 / 结果</p>
                 <h2>{study.outcomeTitle}</h2>
-                <div className="outcome-panel">
+                <div className="case-outcome">
                   <p>{study.outcome.intro}</p>
                   {study.outcome.bullets.length > 0 ? (
                     <ul className="outcome-list">
@@ -96,30 +102,35 @@ export function CaseStudyPage({ study }: CaseStudyPageProps) {
                       ))}
                     </ul>
                   ) : null}
-                  <p className="outcome-closing">{study.outcome.closing}</p>
+                  <p className="case-outcome-closing">{study.outcome.closing}</p>
                 </div>
               </section>
 
-              <section className="case-block">
-                <span className="case-block-num">04 / 技术细节</span>
+              <section className="case-section">
+                <p className="case-section-label">04 / 技术细节</p>
                 <h2>实现方式</h2>
-                <div className="approach-list">
-                  {study.approach.map((item) => (
-                    <div className="approach-item" key={item.title}>
-                      <h3>{item.title}</h3>
-                      <p>{item.body}</p>
-                    </div>
+                <ol className="approach-list">
+                  {study.approach.map((item, index) => (
+                    <li className="approach-item" key={item.title}>
+                      <span className="approach-number">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <div>
+                        <h3>{item.title}</h3>
+                        <p>{item.body}</p>
+                      </div>
+                    </li>
                   ))}
-                </div>
+                </ol>
                 {study.explorer === "retrieval" ? <RetrievalExplorer /> : null}
               </section>
             </div>
 
             <aside className="case-aside" aria-label="项目说明与链接">
-              <div className="aside-card">
-                <p className="aside-eyebrow">About this project</p>
-                <p className="aside-note">{study.asideNote}</p>
-                <div className="aside-links">
+              <div className="case-aside-inner">
+                <p className="case-aside-title">About this note</p>
+                <p className="case-aside-note">{study.asideNote}</p>
+                <nav className="case-aside-links" aria-label="项目相关链接">
                   {study.links.map((link) => (
                     <a
                       key={link.href}
@@ -131,21 +142,21 @@ export function CaseStudyPage({ study }: CaseStudyPageProps) {
                       {link.label}
                     </a>
                   ))}
-                </div>
+                </nav>
               </div>
             </aside>
           </div>
 
           <nav className="wrap case-next" aria-label="项目导航">
             <div>
-              <p>下一个项目</p>
+              <p className="meta-label">下一个项目</p>
               {nextStudy ? (
                 <Link className="case-next-title" href={`/projects/${nextStudy.slug}/`}>
                   {nextStudy.title} <span aria-hidden="true">→</span>
                 </Link>
               ) : null}
             </div>
-            <Link className="text-link" href="/#projects">
+            <Link className="case-next-back" href="/#projects">
               回到所有项目 <span aria-hidden="true">↑</span>
             </Link>
           </nav>

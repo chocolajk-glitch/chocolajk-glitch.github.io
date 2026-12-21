@@ -13,14 +13,14 @@ export const site = {
   url: "https://chocolajk-glitch.github.io",
   title: "杜逸剑 | 正在探索 AI 应用开发",
   description:
-    "杜逸剑的个人主页：记录 AI 应用开发的学习、项目与实践。软件工程本科，预计 2027 年 6 月毕业。",
+    "杜逸剑的个人主页与学习笔记：记录 AI 应用开发的项目、实践与思考。软件工程本科，预计 2027 年 6 月毕业。",
 } as const;
 
 export const intro = {
   location: "中国 · 软件工程本科 · 2027 年 6 月毕业",
   heading: "你好，我是杜逸剑。",
-  lead: "我是一名正在探索 AI 应用开发的计算机专业学生。",
-  body: "从 Python 后端开发开始，逐渐接触 LLM、Agent 和上下文工程。在实习与个人项目中尝试将这些技术应用到真实业务场景，也持续记录学习过程中遇到的问题与思考。",
+  lead: "一个喜欢研究技术，也喜欢把想法做出来的人。",
+  body: "目前专注于 AI 应用开发，正在探索 Agent、上下文工程和后端技术。",
   availability:
     "求职方向：AI 应用开发、Agent 开发与后端开发 · 2027 届毕业生。",
 };
@@ -32,23 +32,55 @@ export const now = {
   text: "正在整理项目笔记，继续探索 Agent 记忆、上下文工程与 RAG 检索评测。",
 };
 
-export type NoteTopic = {
-  name: string;
-  description: string;
+export const noteCategories = [
+  "Agent & LLM",
+  "Backend",
+  "Engineering Practice",
+  "Reading & Thoughts",
+] as const;
+
+export type NoteCategory = (typeof noteCategories)[number];
+
+export type NoteEntry = {
+  id: string;
+  date: string;
+  dateTime: string;
+  title: string;
+  summary: string;
+  categories: NoteCategory[];
+  href: string;
 };
 
-export const noteTopics: NoteTopic[] = [
+export const notes: NoteEntry[] = [
   {
-    name: "Agent & LLM",
-    description: "上下文工程、工具调用、记忆与评测。",
+    id: "yanjia-research-agent",
+    date: "2026.12",
+    dateTime: "2026-12",
+    title: "颜佳ai科研版：把数据核查、统计分析与论文写作串起来",
+    summary:
+      "从皮肤面谱数据与多源科研资料出发，记录科研 Agent 的运行时、授权、工具与可回查的证据链。",
+    categories: ["Agent & LLM"],
+    href: "/projects/deerflow-agent/",
   },
   {
-    name: "Backend",
-    description: "Python、API、数据库，以及把服务做稳的小事。",
+    id: "memory-plugin",
+    date: "2026.12",
+    dateTime: "2026-12",
+    title: "可插拔通用记忆插件：让 Agent 接上此前的处理依据",
+    summary:
+      "跨会话记忆的写入与召回：历史事实、时间衰减、冲突检测，以及低价值记忆归档。",
+    categories: ["Agent & LLM", "Backend"],
+    href: "/projects/memory-plugin/",
   },
   {
-    name: "Engineering Practice",
-    description: "调试、复盘，以及做项目时踩过的坑。",
+    id: "forestry-rag",
+    date: "2026.12",
+    dateTime: "2026-12",
+    title: "林业智能体 RAG 与运维助手：让检索结果可度量",
+    summary:
+      "BM25、Chroma 向量与 RRF 的混合检索链路，配上分层评测、Rerank 优化与运维场景落地。",
+    categories: ["Agent & LLM", "Engineering Practice"],
+    href: "/projects/forestry-rag/",
   },
 ];
 
@@ -109,9 +141,9 @@ export const homeProjects: HomeProject[] = [
 ];
 
 export const aboutParagraphs = [
-  "我是杜逸剑，一名正在探索 AI 应用开发的计算机专业学生。我的起点是 Python 后端开发，后来逐渐接触到 LLM、Agent 和上下文工程。",
+  "我是杜逸剑，一名软件工程专业的学生。我的起点是 Python 后端开发，后来慢慢接触到 LLM、Agent 和上下文工程。",
   "2026 年，我在重庆富沛和科技与杭州小肤科技做过 AI 全栈开发实习：在林业防火共治平台参与记忆插件、RAG 检索与运维 Agent 的开发，也参与公司内部人员 AI 提效工具；在颜佳ai生美/科研版和特惠耗材商城参与后端开发，以及多模态推理网关和日志排查自动化。",
-  "我习惯把问题拆成可以验证的小步骤：先理解真实场景，再动手实现，最后用评测或状态回查确认结果。这个站点会持续记录我的项目、学习笔记和一些阶段性的思考。",
+  "我习惯把问题拆成可以验证的小步骤：先理解真实场景，再动手实现，最后用评测或状态回查确认结果。这个站点会慢慢记下我的项目、学习笔记，还有一些还没有想清楚的问题。",
   "目前关注的方向是 Agent 架构、上下文工程、RAG 检索与评测，以及后端工程实践。",
 ];
 
