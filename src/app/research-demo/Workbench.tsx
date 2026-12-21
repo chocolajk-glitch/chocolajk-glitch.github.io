@@ -16,7 +16,7 @@ const shortcuts = [
 const tidy = "这份模拟数据怎么整理成配对表？请用鱼尾纹长度举例，说明缺失和重复怎么处理，简短回答。";
 const write = "基于刚才的结果，撰写论文方法和结果段落。";
 const replies = {
-  hello: "你好！我是 DeerFlow 皮肤影像科研助手。\n我可以帮你：\n· 查询项目数据、指标和访视信息\n· 设计或执行皮肤影像相关的统计分析\n· 检索文献、方法规范\n· 生成图表、撰写报告或导出结果",
+  hello: "你好！我是颜佳 AI 科研版的皮肤影像科研助手。\n我可以帮你：\n· 查询项目数据、指标和访视信息\n· 设计或执行皮肤影像相关的统计分析\n· 检索文献、方法规范\n· 生成图表、撰写报告或导出结果",
   overview: "当前模拟项目概况：\n· 受试者：48 人\n· 访视：每人均有 D0 和 D28 两次测量\n· 记录/报告：共 96 条记录，对应 96 份模拟报告\n· 指标：4 项\n该数据为合成演示样本。",
   check: "数据质量检查结果：\n· 受试者：48 名\n· 访视：D0、D28，每人均有两次测量\n· 记录：96 次，对应 96 份模拟报告\n· 指标：4 项\n· 缺失/无效配对：未报告缺失，所有模拟指标均为完整配对\n注意：这是模拟合成样本，仅用于演示。",
   tidy: "以“鱼尾纹长度”为例，整理成配对表：\n· 主键：受试者ID + 访视（D0/D28）。\n· 宽表结构：每行一名受试者，列包括 D0_鱼尾纹长度、D28_鱼尾纹长度、差值 = D28 - D0。\n· 缺失处理：任一侧缺失则该行配对不完整；可标记为“不可配对”，不直接填补，除非有明确规则。\n· 重复处理：同一受试者同一访视出现多条记录时，先按时间戳/报告ID去重；若无法判断，保留最新或标记异常，避免重复进入分析。\n当前模拟数据中，48 名受试者均有 D0 和 D28 的完整配对，无缺失。",
@@ -110,7 +110,7 @@ export function Workbench() {
   return <main className={s.app}>
     {sidebar==="open" && <button className={s.overlay} aria-label="关闭菜单" onClick={()=>setSidebar("")}/>}
     <aside className={[s.sidebar,s[sidebar]].join(" ")}>
-      <div className={s.brand}>DeerFlow<button aria-label="收起侧栏" onClick={()=>setSidebar("hidden")}><PanelLeft size={15}/></button></div>
+      <div className={s.brand}>颜佳 AI 科研版<button aria-label="收起侧栏" onClick={()=>setSidebar("hidden")}><PanelLeft size={15}/></button></div>
       <button className={s.newChat} onClick={()=>select(-1)}><MessageSquarePlus size={16}/>新对话</button>
       <div className={s.label}>科研项目</div>
       <button className={s.project} onClick={()=>select(-1)}><Folder size={16}/>皮肤影像配对研究 · 模拟数据</button>
@@ -139,7 +139,7 @@ export function Workbench() {
             return <div key={active+"-"+i} className={s.turn}>
               <div className={s.user}>{question}</div>
               <div className={s.assistant}>
-                <b><Sparkles size={15}/> {kind==="fallback"?"回放提示":"科研助手"}</b>　<small>{kind!=="fallback" && "Qwen3.8-27B · 回放"}</small>
+                <b><Sparkles size={15}/> {kind==="fallback"?"回放提示":"颜佳 AI 科研版"}</b>　<small>{kind!=="fallback" && "Qwen3.8-27B · 回放"}</small>
                 {working?<p>{busy}</p>:<>
                   {(kind==="plan"||kind==="result") && <details><summary>工具调用 · 3 项</summary><p>✓ 检索指标与区域　 ✓ 核查访视与配对　 ✓ 核对分析条件</p></details>}
                   {kind==="plan"?<>
