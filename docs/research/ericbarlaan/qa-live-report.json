@@ -136,6 +136,31 @@
       "detail": ""
     },
     {
+      "name": "home uses latest project title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home has no old project title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home has no removed model-training item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "journey shows updated internship end month",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "journey mentions 颜佳ai生美/科研版",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "status /projects/deerflow-agent/",
       "ok": true,
       "detail": "200"
@@ -143,7 +168,7 @@
     {
       "name": "title /projects/deerflow-agent/",
       "ok": true,
-      "detail": "皮肤影像科研智能体 | 杜逸剑"
+      "detail": "颜佳ai科研版 | 杜逸剑"
     },
     {
       "name": "h1 /projects/deerflow-agent/",
@@ -816,9 +841,19 @@
       "detail": ""
     },
     {
+      "name": "case study reflects new resume description",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "back to all projects scrolls to #projects",
       "ok": true,
       "detail": "top=92"
+    },
+    {
+      "name": "forestry page removed model-training item",
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "explorer first state",
