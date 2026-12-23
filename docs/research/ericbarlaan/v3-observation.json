@@ -5,7 +5,7 @@
   "pages": {
     "home-desktop": {
       "status": 200,
-      "title": "杜逸剑 | 正在探索 AI 应用开发",
+      "title": "首页 · JKkkkkk Blog",
       "scrollHeight": 5202,
       "scrollWidth": 1440,
       "innerWidth": 1440,
@@ -86,7 +86,7 @@
     },
     "deerflow-desktop": {
       "status": 200,
-      "title": "颜佳ai科研版 | 杜逸剑",
+      "title": "颜佳ai科研版 · JKkkkkk Blog",
       "scrollHeight": 3485,
       "scrollWidth": 1440,
       "innerWidth": 1440,
@@ -94,7 +94,7 @@
     },
     "memory-desktop": {
       "status": 200,
-      "title": "可插拔通用记忆插件 | 杜逸剑",
+      "title": "可插拔通用记忆插件 · JKkkkkk Blog",
       "scrollHeight": 2755,
       "scrollWidth": 1440,
       "innerWidth": 1440,
@@ -102,7 +102,7 @@
     },
     "forestry-desktop": {
       "status": 200,
-      "title": "林业智能体 RAG 与运维助手 | 杜逸剑",
+      "title": "林业智能体 RAG 与运维助手 · JKkkkkk Blog",
       "scrollHeight": 3756,
       "scrollWidth": 1440,
       "innerWidth": 1440,
@@ -110,7 +110,7 @@
     },
     "privacy-desktop": {
       "status": 200,
-      "title": "隐私 | 杜逸剑",
+      "title": "隐私 · JKkkkkk Blog",
       "scrollHeight": 1028,
       "scrollWidth": 1440,
       "innerWidth": 1440,
@@ -118,7 +118,7 @@
     },
     "not-found-desktop": {
       "status": 200,
-      "title": "页面未找到 | 杜逸剑",
+      "title": "页面未找到 · JKkkkkk Blog",
       "scrollHeight": 1000,
       "scrollWidth": 1440,
       "innerWidth": 1440,
@@ -126,7 +126,7 @@
     },
     "home-mobile": {
       "status": 200,
-      "title": "杜逸剑 | 正在探索 AI 应用开发",
+      "title": "首页 · JKkkkkk Blog",
       "scrollHeight": 6581,
       "scrollWidth": 390,
       "innerWidth": 390,
@@ -207,7 +207,7 @@
     },
     "deerflow-mobile": {
       "status": 200,
-      "title": "颜佳ai科研版 | 杜逸剑",
+      "title": "颜佳ai科研版 · JKkkkkk Blog",
       "scrollHeight": 4691,
       "scrollWidth": 390,
       "innerWidth": 390,
@@ -215,7 +215,7 @@
     },
     "memory-mobile": {
       "status": 200,
-      "title": "可插拔通用记忆插件 | 杜逸剑",
+      "title": "可插拔通用记忆插件 · JKkkkkk Blog",
       "scrollHeight": 3731,
       "scrollWidth": 390,
       "innerWidth": 390,
@@ -223,7 +223,7 @@
     },
     "forestry-mobile": {
       "status": 200,
-      "title": "林业智能体 RAG 与运维助手 | 杜逸剑",
+      "title": "林业智能体 RAG 与运维助手 · JKkkkkk Blog",
       "scrollHeight": 4902,
       "scrollWidth": 390,
       "innerWidth": 390,
@@ -231,7 +231,7 @@
     },
     "privacy-mobile": {
       "status": 200,
-      "title": "隐私 | 杜逸剑",
+      "title": "隐私 · JKkkkkk Blog",
       "scrollHeight": 1136,
       "scrollWidth": 390,
       "innerWidth": 390,
@@ -239,7 +239,7 @@
     },
     "not-found-mobile": {
       "status": 200,
-      "title": "页面未找到 | 杜逸剑",
+      "title": "页面未找到 · JKkkkkk Blog",
       "scrollHeight": 844,
       "scrollWidth": 390,
       "innerWidth": 390,

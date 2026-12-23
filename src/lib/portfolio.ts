@@ -6,14 +6,15 @@ export type SiteLink = {
 
 export const site = {
   name: "杜逸剑",
+  blogName: "JKkkkkk Blog",
   role: "AI 应用开发",
   email: "chocolajk@gmail.com",
   github: "https://github.com/chocolajk-glitch",
   resume: "/resume.pdf",
   url: "https://chocolajk-glitch.github.io",
-  title: "杜逸剑 | 正在探索 AI 应用开发",
+  title: "首页 · JKkkkkk Blog",
   description:
-    "杜逸剑的个人主页与学习笔记：记录 AI 应用开发的项目、实践与思考。软件工程本科，预计 2027 年 6 月毕业。",
+    "JKkkkkk Blog 是杜逸剑的个人主页与学习笔记，记录 AI 应用开发的项目、实践与思考。软件工程本科，预计 2027 年 6 月毕业。",
 } as const;
 
 export const intro = {

@@ -1,8 +1,10 @@
-# 杜逸剑 · 个人主页
+# JKkkkkk Blog
 
-一个 Editorial Design 风格的个人主页与技术笔记本。以纸张、墨水与少量砖红构建阅读层次，服务于 2027 届校招与实习求职。
+杜逸剑的个人主页与技术笔记本，采用 Editorial Design 风格。以纸张、墨水与少量砖红构建阅读层次，服务于 2027 届校招与实习求职。
 
 **在线访问：** https://chocolajk-glitch.github.io/
+
+网页标题采用 `页面名 · 站点名` 的格式：首页为「首页 · JKkkkkk Blog」，项目页为「颜佳ai科研版 · JKkkkkk Blog」，依此类推。
 
 ## 设计方向
 
@@ -56,7 +58,7 @@ npm run check    # lint + typecheck + 静态导出构建
 
 大部分文案集中在 [`src/lib/portfolio.ts`](src/lib/portfolio.ts)：
 
-- `site`：姓名、邮箱、GitHub、简历路径、站点标题与描述
+- `site`：姓名、站点名 `blogName`、邮箱、GitHub、简历路径、标题与描述
 - `intro`：首屏自述、毕业时间与求职方向
 - `now` / `focusAreas`：首屏 NOW 行与 About 的正在探索
 - `homeProjects`：项目列表的摘要、我的参与、结果、工具、状态

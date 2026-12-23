@@ -9,7 +9,7 @@
     {
       "name": "title /",
       "ok": true,
-      "detail": "杜逸剑 | 正在探索 AI 应用开发"
+      "detail": "首页 · JKkkkkk Blog"
     },
     {
       "name": "h1 /",
@@ -55,6 +55,26 @@
       "name": "nav links point to home anchors",
       "ok": true,
       "detail": "[{\"text\":\"Home\",\"href\":\"/#home\"},{\"text\":\"Projects\",\"href\":\"/#projects\"},{\"text\":\"Notes\",\"href\":\"/#notes\"},{\"text\":\"Journey\",\"href\":\"/#journey\"},{\"text\":\"About\",\"href\":\"/#about\"},{\"text\":\"Contact\",\"href\":\"/#contact\"}]"
+    },
+    {
+      "name": "header brand uses the blog name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "header brand aria-label uses the blog name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "footer still names the owner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "open graph site name uses the blog name",
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "home shows new email",
@@ -229,7 +249,7 @@
     {
       "name": "title /projects/deerflow-agent/",
       "ok": true,
-      "detail": "颜佳ai科研版 | 杜逸剑"
+      "detail": "颜佳ai科研版 · JKkkkkk Blog"
     },
     {
       "name": "h1 /projects/deerflow-agent/",
@@ -274,7 +294,7 @@
     {
       "name": "title /projects/memory-plugin/",
       "ok": true,
-      "detail": "可插拔通用记忆插件 | 杜逸剑"
+      "detail": "可插拔通用记忆插件 · JKkkkkk Blog"
     },
     {
       "name": "h1 /projects/memory-plugin/",
@@ -319,7 +339,7 @@
     {
       "name": "title /projects/forestry-rag/",
       "ok": true,
-      "detail": "林业智能体 RAG 与运维助手 | 杜逸剑"
+      "detail": "林业智能体 RAG 与运维助手 · JKkkkkk Blog"
     },
     {
       "name": "h1 /projects/forestry-rag/",
@@ -364,7 +384,7 @@
     {
       "name": "title /privacy/",
       "ok": true,
-      "detail": "隐私 | 杜逸剑"
+      "detail": "隐私 · JKkkkkk Blog"
     },
     {
       "name": "h1 /privacy/",
@@ -409,7 +429,7 @@
     {
       "name": "title /404.html",
       "ok": true,
-      "detail": "页面未找到 | 杜逸剑"
+      "detail": "页面未找到 · JKkkkkk Blog"
     },
     {
       "name": "h1 /404.html",

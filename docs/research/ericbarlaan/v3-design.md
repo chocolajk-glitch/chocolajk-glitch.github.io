@@ -67,7 +67,7 @@
 ## 验证
 
 - `npm run check`：lint、TypeScript、静态导出全部通过。
-- 本地 QA：`docs/research/ericbarlaan/qa-report.json`，**296 项检查通过，0 error / 0 warning**。
+- 本地 QA：`docs/research/ericbarlaan/qa-report.json`，**300 项检查通过，0 error / 0 warning**。
 - 覆盖 28 个宽度（1440 → 320px，含所有断点边界）与五个页面无横向溢出。
 - 校验六个导航锚点、项目跳转与返回、下一个项目、检索交互、Notes 分类 / 搜索 / 空状态 / 清除筛选。
 - 自动检查“无渐变、无阴影、无圆角卡片”、无封面图片、900px 版心与主题色变量。
@@ -80,3 +80,9 @@
 - Notes 日期目前统一使用 `2026.12`（整理上站月份），若需要精确日期或「更新于」字段，需要你提供。
 - v2 的自绘封面已移除；如果以后有真实项目截图或正式架构图，建议按编辑式插页加入详情页。
 - 主页没有放未确认的兴趣、生活照或项目图片；这些内容需你提供后才会添加。
+
+## 站点命名更新（2026-12-23）
+
+- 网站品牌名改为 **JKkkkkk Blog**，页头品牌同步更新。
+- 浏览器标签统一为 `页面名 · JKkkkkk Blog`：`首页 · JKkkkkk Blog`、`颜佳ai科研版 · JKkkkkk Blog`、`隐私 · JKkkkkk Blog` 等。
+- `siteName`、`applicationName`、Open Graph 与项目元数据同步；个人姓名、页脚版权与全部内容保持不变。

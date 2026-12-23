@@ -22,8 +22,8 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <Link className="brand" href="/" aria-label={`${site.name}，回到首页`}>
-          <span className="brand-name">{site.name}</span>
+        <Link className="brand" href="/" aria-label={`${site.blogName}，回到首页`}>
+          <span className="brand-name">{site.blogName}</span>
           <span className="brand-dot" aria-hidden="true">
             .
           </span>

@@ -12,13 +12,13 @@ export function caseMetadata(study: CaseStudy): Metadata {
       type: "article",
       locale: "zh_CN",
       url: path,
-      siteName: `${site.name}的个人主页`,
-      title: `${study.title} | ${site.name}`,
+      siteName: site.blogName,
+      title: `${study.title} · ${site.blogName}`,
       description: study.metaDescription,
     },
     twitter: {
       card: "summary",
-      title: `${study.title} | ${site.name}`,
+      title: `${study.title} · ${site.blogName}`,
       description: study.metaDescription,
     },
   };

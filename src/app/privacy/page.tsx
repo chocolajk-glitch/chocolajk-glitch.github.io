@@ -9,7 +9,7 @@ import { site } from "@/lib/portfolio";
 
 export const metadata: Metadata = {
   title: "隐私",
-  description: `${site.name}的个人主页隐私说明。`,
+  description: `${site.blogName} 的隐私说明。`,
   alternates: { canonical: "/privacy/" },
 };
 
