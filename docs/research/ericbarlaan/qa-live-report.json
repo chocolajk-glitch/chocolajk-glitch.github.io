@@ -9,7 +9,7 @@
     {
       "name": "title /",
       "ok": true,
-      "detail": "杜逸剑 | 正在探索 AI 应用开发"
+      "detail": "首页 · JKkkkkk Blog"
     },
     {
       "name": "h1 /",
@@ -57,6 +57,26 @@
       "detail": "[{\"text\":\"Home\",\"href\":\"/#home\"},{\"text\":\"Projects\",\"href\":\"/#projects\"},{\"text\":\"Notes\",\"href\":\"/#notes\"},{\"text\":\"Journey\",\"href\":\"/#journey\"},{\"text\":\"About\",\"href\":\"/#about\"},{\"text\":\"Contact\",\"href\":\"/#contact\"}]"
     },
     {
+      "name": "header brand uses the blog name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "header brand aria-label uses the blog name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "footer still names the owner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "open graph site name uses the blog name",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "home shows new email",
       "ok": true,
       "detail": ""
@@ -94,17 +114,17 @@
     {
       "name": "no gradient treatments",
       "ok": true,
-      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0,\"demoRounded\":1}"
     },
     {
       "name": "no shadows",
       "ok": true,
-      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0,\"demoRounded\":1}"
     },
     {
-      "name": "no rounded cards or pills",
+      "name": "no rounded cards or pills in editorial UI",
       "ok": true,
-      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0,\"demoRounded\":1}"
     },
     {
       "name": "editorial wrap is 900px wide",
@@ -229,7 +249,7 @@
     {
       "name": "title /projects/deerflow-agent/",
       "ok": true,
-      "detail": "颜佳ai科研版 | 杜逸剑"
+      "detail": "颜佳ai科研版 · JKkkkkk Blog"
     },
     {
       "name": "h1 /projects/deerflow-agent/",
@@ -274,7 +294,7 @@
     {
       "name": "title /projects/memory-plugin/",
       "ok": true,
-      "detail": "可插拔通用记忆插件 | 杜逸剑"
+      "detail": "可插拔通用记忆插件 · JKkkkkk Blog"
     },
     {
       "name": "h1 /projects/memory-plugin/",
@@ -319,7 +339,7 @@
     {
       "name": "title /projects/forestry-rag/",
       "ok": true,
-      "detail": "林业智能体 RAG 与运维助手 | 杜逸剑"
+      "detail": "林业智能体 RAG 与运维助手 · JKkkkkk Blog"
     },
     {
       "name": "h1 /projects/forestry-rag/",
@@ -364,7 +384,7 @@
     {
       "name": "title /privacy/",
       "ok": true,
-      "detail": "隐私 | 杜逸剑"
+      "detail": "隐私 · JKkkkkk Blog"
     },
     {
       "name": "h1 /privacy/",
@@ -409,7 +429,7 @@
     {
       "name": "title /404.html",
       "ok": true,
-      "detail": "页面未找到 | 杜逸剑"
+      "detail": "页面未找到 · JKkkkkk Blog"
     },
     {
       "name": "h1 /404.html",
@@ -1202,6 +1222,11 @@
       "detail": "200"
     },
     {
+      "name": "internal link /research-demo/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
       "name": "internal link /resume.pdf",
       "ok": true,
       "detail": "200"
@@ -1480,6 +1505,31 @@
       "name": "favicon ico",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "research demo status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research demo title carries the blog name",
+      "ok": true,
+      "detail": "颜佳 AI 科研版 · Agent 对话回放 · JKkkkkk Blog"
+    },
+    {
+      "name": "research demo heading is intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research demo canonical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research demo has no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
     }
   ],
   "errors": [],
