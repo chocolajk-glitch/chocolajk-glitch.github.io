@@ -114,17 +114,17 @@
     {
       "name": "no gradient treatments",
       "ok": true,
-      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0,\"demoRounded\":1}"
     },
     {
       "name": "no shadows",
       "ok": true,
-      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0,\"demoRounded\":1}"
     },
     {
-      "name": "no rounded cards or pills",
+      "name": "no rounded cards or pills in editorial UI",
       "ok": true,
-      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0}"
+      "detail": "{\"gradients\":0,\"shadows\":0,\"rounded\":0,\"demoRounded\":1}"
     },
     {
       "name": "editorial wrap is 900px wide",
@@ -1222,6 +1222,11 @@
       "detail": "200"
     },
     {
+      "name": "internal link /research-demo/",
+      "ok": true,
+      "detail": "200"
+    },
+    {
       "name": "internal link /resume.pdf",
       "ok": true,
       "detail": "200"
@@ -1500,6 +1505,31 @@
       "name": "favicon ico",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "research demo status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research demo title carries the blog name",
+      "ok": true,
+      "detail": "颜佳 AI 科研版 · Agent 对话回放 · JKkkkkk Blog"
+    },
+    {
+      "name": "research demo heading is intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research demo canonical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research demo has no horizontal overflow",
+      "ok": true,
+      "detail": "{\"scrollWidth\":1440,\"innerWidth\":1440}"
     }
   ],
   "errors": [],

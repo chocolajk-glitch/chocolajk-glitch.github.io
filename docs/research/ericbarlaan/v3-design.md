@@ -27,7 +27,7 @@
 - 中文：现代无衬线系统字体；英文装饰（页首 Personal site & notebook、About this note）：衬线斜体；编号/日期/元信息：等宽字体。
 - 内容版心 900px，`wrap` 最大 980px 含留白；长文行宽约 660–760px。
 - 动效只保留页面淡入、链接颜色、下划线和 3px 的箭头位移；`prefers-reduced-motion` 下关闭。
-- 全站没有渐变、阴影、圆角卡片、胶囊标签、板块色块分离或装饰图片。
+- 第三版编辑式界面没有渐变、阴影、圆角卡片、胶囊标签、板块色块分离或装饰图片（后续并入的科研 Demo 工作台及其入口提示条保留独立样式）。
 
 ### 首页
 
@@ -67,12 +67,12 @@
 ## 验证
 
 - `npm run check`：lint、TypeScript、静态导出全部通过。
-- 本地 QA：`docs/research/ericbarlaan/qa-report.json`，**300 项检查通过，0 error / 0 warning**。
+- 本地 QA：`docs/research/ericbarlaan/qa-report.json`，**306 项检查通过，0 error / 0 warning**。
 - 覆盖 28 个宽度（1440 → 320px，含所有断点边界）与五个页面无横向溢出。
 - 校验六个导航锚点、项目跳转与返回、下一个项目、检索交互、Notes 分类 / 搜索 / 空状态 / 清除筛选。
 - 自动检查“无渐变、无阴影、无圆角卡片”、无封面图片、900px 版心与主题色变量。
 - 截图：`docs/design-references/v3-local-*`；观察数据：`docs/research/ericbarlaan/v3-observation.json`。
-- 线上验证：GitHub Actions 部署成功；线上复跑 296 项全部通过（0 error / 0 warning），报告为 `qa-live-report.json`。
+- 线上验证：GitHub Actions 部署成功；线上复跑 306 项全部通过（0 error / 0 warning），报告为 `qa-live-report.json`。
 
 ## 仍待确认
 
@@ -86,3 +86,4 @@
 - 网站品牌名改为 **JKkkkkk Blog**，页头品牌同步更新。
 - 浏览器标签统一为 `页面名 · JKkkkkk Blog`：`首页 · JKkkkkk Blog`、`颜佳ai科研版 · JKkkkkk Blog`、`隐私 · JKkkkkk Blog` 等。
 - `siteName`、`applicationName`、Open Graph 与项目元数据同步；个人姓名、页脚版权与全部内容保持不变。
+- 同期合并远端新增的 `/research-demo/` 与科研 Demo 入口；其标题同样带 `· JKkkkkk Blog` 后缀，功能与深色工作台样式保持不变。

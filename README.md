@@ -39,6 +39,7 @@
 | `/projects/deerflow-agent/` | 颜佳ai科研版（DeerFlow 二次开发） |
 | `/projects/memory-plugin/` | 可插拔通用记忆插件 |
 | `/projects/forestry-rag/` | 林业智能体 RAG 与运维助手（含检索链路交互） |
+| `/research-demo/` | 颜佳 AI 科研版 · 科研 Agent 对话回放（模拟数据，独立深色工作台） |
 | `/privacy/` | 隐私说明 |
 | `/resume.pdf` | 简历 PDF（2026.12 版） |
 
@@ -89,7 +90,7 @@ npm run check    # lint + typecheck + 静态导出构建
 - 版心：内容最大 900px；`wrap` 最大 980px，含左右留白
 - 响应式断点：860 / 800 / 720 / 640 / 560 / 420 / 360px
 - 动效：0.43s 页面淡入、链接下划线/颜色、项目与笔记悬停时的轻微位移；`prefers-reduced-motion` 下关闭
-- 无渐变、无阴影、无圆角卡片、无胶囊技能标签、无背景色分区
+- 编辑式界面无渐变、无阴影、无圆角卡片、无胶囊技能标签；科研 Demo 入口与深色工作台保留独立界面样式
 
 ## 内容边界
 

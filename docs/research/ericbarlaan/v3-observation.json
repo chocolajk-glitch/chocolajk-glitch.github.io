@@ -6,7 +6,7 @@
     "home-desktop": {
       "status": 200,
       "title": "首页 · JKkkkkk Blog",
-      "scrollHeight": 5202,
+      "scrollHeight": 5333,
       "scrollWidth": 1440,
       "innerWidth": 1440,
       "h1": "你好，我是杜逸剑。",
@@ -39,12 +39,12 @@
           "x": 0,
           "y": 794,
           "w": 1440,
-          "h": 1145
+          "h": 1191
         },
         "projectRows": [
           {
             "w": 900,
-            "h": 289
+            "h": 335
           },
           {
             "w": 900,
@@ -57,25 +57,25 @@
         ],
         "notebook": {
           "x": 270,
-          "y": 2185,
+          "y": 2315,
           "w": 900,
           "h": 589
         },
         "journey": {
           "x": 270,
-          "y": 3117,
+          "y": 3248,
           "w": 900,
           "h": 496
         },
         "about": {
           "x": 0,
-          "y": 3711,
+          "y": 3842,
           "w": 1440,
           "h": 916
         },
         "contact": {
           "x": 270,
-          "y": 4873,
+          "y": 5004,
           "w": 900,
           "h": 154
         },
@@ -87,7 +87,7 @@
     "deerflow-desktop": {
       "status": 200,
       "title": "颜佳ai科研版 · JKkkkkk Blog",
-      "scrollHeight": 3485,
+      "scrollHeight": 3564,
       "scrollWidth": 1440,
       "innerWidth": 1440,
       "h1": "颜佳ai科研版"
@@ -127,7 +127,7 @@
     "home-mobile": {
       "status": 200,
       "title": "首页 · JKkkkkk Blog",
-      "scrollHeight": 6581,
+      "scrollHeight": 6775,
       "scrollWidth": 390,
       "innerWidth": 390,
       "h1": "你好，我是杜逸剑。",
@@ -160,12 +160,12 @@
           "x": 0,
           "y": 852,
           "w": 390,
-          "h": 1804
+          "h": 1851
         },
         "projectRows": [
           {
             "w": 350,
-            "h": 523
+            "h": 569
           },
           {
             "w": 350,
@@ -178,25 +178,25 @@
         ],
         "notebook": {
           "x": 20,
-          "y": 2871,
+          "y": 3065,
           "w": 350,
           "h": 905
         },
         "journey": {
           "x": 20,
-          "y": 4054,
+          "y": 4248,
           "w": 350,
           "h": 669
         },
         "about": {
           "x": 0,
-          "y": 4787,
+          "y": 4981,
           "w": 390,
           "h": 1247
         },
         "contact": {
           "x": 20,
-          "y": 6248,
+          "y": 6442,
           "w": 350,
           "h": 156
         },
@@ -208,7 +208,7 @@
     "deerflow-mobile": {
       "status": 200,
       "title": "颜佳ai科研版 · JKkkkkk Blog",
-      "scrollHeight": 4691,
+      "scrollHeight": 4837,
       "scrollWidth": 390,
       "innerWidth": 390,
       "h1": "颜佳ai科研版"
